@@ -6,7 +6,7 @@ This is a simple initial recipe to get started with the **git** workflow for our
 
 Most access is via a standard web browser. The ones that work best are Mozilla FireFox and Google Chrome.
 
-## Tools
+## Web Tools
 
 ### GitHub Itself
 
@@ -39,5 +39,18 @@ The next tool to enable is **ZenHub**, which is also a web app, running in a bro
 3. The assignee starts working on the issue by dragging it into the "In Progress" column. At the same time he/she creates a new branch in the working repository. By convention this branch is named as "task-<issue#>" and taken from the "development" branch.  
 4. Then when he/she considers the issue completed it is moved to "Review/QA", after which the work is reviewed and possibly commented by another team member.
 5. When all goes well, and the review comments have been addressed, a _Pull Request_ is raised for branch "task-<issue#>". One of the team administrators then checks that all quality checks / rules are adhered to, and merges the branch back into the main "development" branch. At this point the issue is moved to "Done".
-   
- 
+
+## Working with Git
+
+In the web view of a GitHub repository the content is show under the "Code" tab. However, normally we work with a local replica of the code of interest on our local computer. In order to work smoothly with that code -- which as said includes source code, but also any other documents, files or data put under version control -- one needs a _Git Client_ tool on the local computer. There exist many of such tools, ranging from the bare bones (very powerful but terse) _git_ command line tool to more user-friendly GUI tools. See the [main Git site](https://git-scm.com) for detailed info on _git_ itself and [awesome git tools](https://github.com/dictcp/awesome-git) for a good overview of tools, most of which are free and open source.
+
+In my experience on Windows the most easy-to-use tools to start with are:
+* [TortoiseGit](https://tortoisegit.org/) which integrates with the Windows Explorer file manager, and,
+* [GitExtensions](https://gitextensions.github.io/).
+
+For the exercise below it is assumed that you have downloaded and installed _TortoiseGit_.
+
+### Exercise 1 - Clone the st4se/playground repository to your local machine
+
+1. Create a working folder on a harddisk, e.g. `C:\_repos_git_tutorial`.
+
