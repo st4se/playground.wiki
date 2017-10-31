@@ -56,7 +56,7 @@ For the exercise below it is assumed that you have downloaded and installed _Tor
 2. Right-click on the folder, and find the _TortoiseGit_ context menu `Git Clone...` and select it.  
    ![TortoiseGit Git Clone context](https://github.com/st4se/playground/blob/master/images/tortoisegit-git-clone.png)
 3. In the displayed dialog put `https://github.com/st4se/playground.git` in the URL field, and click the `OK` button.  
-   ![TortoiseGit Git Clone dialog](https://github.com/st4se/playground/blob/master/images/tortoisegit-clone-dialog.PNG)
+   ![TortoiseGit Git Clone dialog](https://github.com/st4se/playground/blob/master/images/tortoisegit-clone-dialog.PNG)  
    For the first time, you will be prompted for your GitHub credentials, and then the clone will be created on your local file system, in the folder specified in the `Git Clone dialog`.
 4. Browse the folder and its contents and check that it is the same as on GitHub at [https://github.com/st4se/playground](https://github.com/st4se/playground).
 
