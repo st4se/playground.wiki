@@ -53,4 +53,28 @@ For the exercise below it is assumed that you have downloaded and installed _Tor
 ### Exercise 1 - Clone the st4se/playground repository to your local machine
 
 1. Create a working folder on a harddisk, e.g. `C:\_repos_git_tutorial`.
+2. Right-click on the folder, and find the _TortoiseGit_ context menu `Git Clone...` and select it.  
+   ![TortoiseGit Git Clone context](https://github.com/st4se/playground/blob/master/images/tortoisegit-git-clone.png)
+3. In the displayed dialog put `https://github.com/st4se/playground.git` in the URL field, and click the `OK` button.  
+   ![TortoiseGit Git Clone dialog](https://github.com/st4se/playground/blob/master/images/tortoisegit-clone-dialog.PNG)
+   For the first time, you will be prompted for your GitHub credentials, and then the clone will be created on your local file system, in the folder specified in the `Git Clone dialog`.
+4. Browse the folder and its contents and check that it is the same as on GitHub at [https://github.com/st4se/playground](https://github.com/st4se/playground).
+
+### Exercise 2 - Make a modification and push it back to the playground repository at GitHub
+
+1. Find the file `core-team.txt`, and open it in any editor or Notepad.
+2. Add your name in the file and save it.
+3. Right-click on the filename and select the _TortoiseGit_ context menu `Git Commit -> "master" ...`.
+4. In the dialog that opens, in the `Message` box at the top write a message describing your change.
+5. Subsequently, select the `Commit & Push` button at the right-bottom corner, and click it.
+6. If everything goes well, the modified file is now being committed to your local "playground" git repository and pushed to the `origin` "playground" repository on GitHub.
+7. In the web browser check that indeed on GitHub the `core-team.txt` is now the one containing your modification and check that your commit with your log message is also present.
+8. Repeat some other changes to the same file, or create new file and try to commit and/or push that one too.
+
+### More information
+
+* A more extensive tutorial on the use of GitHub is available at the [GitHub Guides](https://guides.github.com/activities/hello-world/).
+* Getting started info from ZenHub is available at e.g. [Project Management with ZenHub](https://www.zenhub.com/guides/project-management-with-zenhub) and [Setup ZenHub Boards](https://www.zenhub.com/guides/setup-my-zenhub-boards).
+
+
 
