@@ -60,7 +60,7 @@ For the exercise below it is assumed that you have downloaded and installed _Tor
    For the first time, you will be prompted for your GitHub credentials, and then the clone will be created on your local file system, in the folder specified in the `Git Clone dialog`.
 4. Browse the folder and its contents and check that it is the same as on GitHub at [https://github.com/st4se/playground](https://github.com/st4se/playground).
 
-### Exercise 2 - Make a modification and push it back to the playground repository at GitHub
+### Exercise 2 - Make a modification, commit it to your local git repo and push it back to the playground repository at GitHub
 
 1. Find the file `core-team.txt`, and open it in any editor or Notepad.
 2. Add your name in the file and save it.
