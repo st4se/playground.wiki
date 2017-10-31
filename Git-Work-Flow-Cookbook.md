@@ -17,6 +17,10 @@ Most access is via a standard web browser. The ones that work best are Mozilla F
 
 We'll use GitHub for version controlled sharing and distribution of source code, documentation, wiki and any other relevant data, as well as for basic collaboration features like issue tracking, branching and pull requests.
 
+As a convention we will have two main branches in each repository:
+* The "master" branch which contains the latest _production or operational release_, and possible bug fixes needed for operational use. Each release is marked with a so-called _tag_ which follows a naming convention and numbering scheme in accordance with [Semantic Versioning](http://semver.org/), e.g. "v2.3.12".
+* The "development" branch on which new features and improvements are being developed and tested.
+
 ### ZenHub
 
 The next tool to enable is **ZenHub**, which is also a web app, running in a browser. **ZenHub** runs on top of the **GitHub** user interface and adds nicely integrated agile project management and software engineering support.
@@ -24,7 +28,16 @@ The next tool to enable is **ZenHub**, which is also a web app, running in a bro
 1. Navigate to [ZenHub](https://www.zenhub.com/) and sign up with the primary e-mail address that you used to register on **GitHub**.
 2. After you have received their welcome message, navigate down on the the main **ZenHub** page, and click to install the ![ZenHub Browser Extension](https://github.com/st4se/playground/blob/master/images/ZenHub-Browser-Extension.PNG).  
    Note: This only works with FireFox or Chrome.
-3. 
+3. Upon successful installation, you should now see in your browser -- when pointing to [https://github.com/st4se/playground](https://github.com/st4se/playground) an additional **Boards** tab, like in the screenshot below.  
+![ZenHub Boards Tab](https://github.com/st4se/playground/blob/master/images/ZenHub-Boards-Tab.PNG)
+4. This is the agile [Kanban Board](https://en.wikipedia.org/wiki/Kanban) that we will use to drive our workflow.
+
+#### The ZenHub Agile Workflow
+
+1. Newly raised issues -- through the [Issues Tab](https://github.com/st4se/playground/issues) -- will appear in the leftmost "New Issues" column.
+2. Issues can then be moved -- by drag-and-drop -- to the "Icebox" or "Backlog" column. The "Icebox" is meant for parking issues of no immediate concern. In the "Backlog" issues to be addressed in the next "Sprint" (i.e. fixed time-boxed period of work of e.g. 4 weeks) can be grouped by _Milestone_. For each "Sprint" a new _Milestone_ is created, using the green "+" button on the right hand side of the board. From the "Backlog" team members can pick issues (tasks) to work on, by becoming the assignee for that issue.
+3. The assignee starts working on the issue by dragging it into the "In Progress" column. At the same time he/she creates a new branch in the working repository. By convention this branch is named as "task-<issue#>" and taken from the "development" branch.  
+4. Then when he/she considers the issue completed it is moved to "Review/QA", after which the work is reviewed and possibly commented by another team member.
+5. When all goes well, and the review comments have been addressed, a _Pull Request_ is raised for branch "task-<issue#>". One of the team administrators then checks that all quality checks / rules are adhered to, and merges the branch back into the main "development" branch. At this point the issue is moved to "Done".
+   
  
-   
-   
