@@ -26,7 +26,7 @@ As a convention we will have two main branches in each repository:
 The next tool to enable is **ZenHub**, which is also a web app, running in a browser. **ZenHub** runs on top of the **GitHub** user interface and adds nicely integrated agile project management and software engineering support.
 
 1. Navigate to [ZenHub](https://www.zenhub.com/) and sign up with the primary e-mail address that you used to register on **GitHub**.
-2. After you have received their welcome message, navigate down on the the main **ZenHub** page, and click to install the ![ZenHub Browser Extension](https://github.com/st4se/playground/blob/master/images/ZenHub-Browser-Extension.PNG).  
+2. After you have received their welcome message, navigate down on the the main **ZenHub** page, and install the _ZenHub Browser Extension_ by clicking on its label, as in the screenshot below: ![ZenHub Browser Extension](https://github.com/st4se/playground/blob/master/images/ZenHub-Browser-Extension.PNG)  
    Note: This only works with FireFox or Chrome.
 3. Upon successful installation, you should now see in your browser -- when pointing to [https://github.com/st4se/playground](https://github.com/st4se/playground) an additional **Boards** tab, like in the screenshot below.  
 ![ZenHub Boards Tab](https://github.com/st4se/playground/blob/master/images/ZenHub-Boards-Tab.PNG)
