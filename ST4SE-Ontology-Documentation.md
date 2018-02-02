@@ -16,7 +16,6 @@ The following pages provide descriptions of the ST4SE ontologies and their const
 * List IRI's of imported ontologies
 
 ## Ontology Constituent Entities
-
 ### (OWL) Classes
 * Class Identifier
 * Natural Language Definition
