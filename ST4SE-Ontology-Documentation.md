@@ -22,11 +22,13 @@ The following pages provide descriptions of the ST4SE ontologies and their const
 * Class Identifier
 * Natural Language Definition
 * Definition Source
+* Intent (optional)
 * Formal Definition
 
 ### (OWL) Relations: Object/Data Properties
 * Relation Identifier
 * Natural Language Definition (optional)
+* Intent (optional)
 * Domain
 * Range
 
