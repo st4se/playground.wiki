@@ -1,9 +1,9 @@
-Create toplevel structure of wikipage for composition.
-This page will be the opening page for documentation of ST4SE ontologies and their entities.
+Issue 19: Create toplevel structure of wikipage for composition.
+# ST4SE Ontology Documentation 
+The following pages provide descriptions of the ST4SE ontologies and their constituents.
 
-The following provides a description of the constituents of the ontology.
-
-# Ontology 
+Documentation Format
+## Ontology 
 * Name
 * IRI
 * Scope
@@ -11,18 +11,18 @@ The following provides a description of the constituents of the ontology.
 * Copyright
 * Version
 
-# Import Ontologies
+## Imported Ontologies
 * List IRI's of imported ontologies
 
-# Ontology Constituent Entities
+## Ontology Constituent Entities
 
-## (OWL) Classes
+### (OWL) Classes
 * Class Identifier
 * Natural Language Definition
 * Definition Source
 * Formal Definition
 
-## (OWL) Relations: Object/Data Properties
+### (OWL) Relations: Object/Data Properties
 * Relation Identifier
 * Natural Language Definition (optional)
 * Domain
