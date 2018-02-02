@@ -1,7 +1,7 @@
 Issue 19: Create toplevel structure of wikipage for composition.
 The following pages provide descriptions of the ST4SE ontologies and their constituents.
 
-Composition Ontology
+[Composition Ontology](https://github.com/st4se/playground/wiki/Composition-Ontology)
 
 # Documentation Format
 ## Ontology 
