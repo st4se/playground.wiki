@@ -1,0 +1,1 @@
+The ST4SE Core Ontology contains those notions and their relations needed by all ST4SE ontologies.
