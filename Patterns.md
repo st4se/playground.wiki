@@ -3,24 +3,22 @@ This page will cover the patterns. The initial set of patterns identified in our
 We need to develop a Pattern for documenting Patterns.
 
 ### Function
-* * Functional decomposition
-* * Functional allocation
+* Functional decomposition
+* Functional allocation
 
 ### Problem specification -- Requirements
 
-* * Constraints
-* * Objectives
-* * Refinement
-* * Derivation
+* Constraints
+* Objectives
+* Refinement
+* Derivation
 
 ### Structure
 
-* * Structural composition
-* * Interconnection
-* * Interface definition
+* Structural composition
+* Interconnection
+* Interface definition
 
 ### Behavior
-
-    ...
 
 ### Analysis 
