@@ -11,3 +11,6 @@ We commonly have Core Team meeting on a weekly basis.
 
 We have had three face-to-face meeting, and most recent meeting was held on [January 24, 2018](https://github.com/st4se/playground/wiki/Notes-2018-01-24)
 
+Bill Schindell gave a presentation related to the patterns discussion that we had on January 24th.
+* Pattern-Based Systems Engineering (PBSE), Based On S*MBSE Models
+
