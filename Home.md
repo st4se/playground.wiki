@@ -15,3 +15,5 @@ We have had three face-to-face meeting, and most recent meeting was held on [Jan
 Bill Schindell gave a presentation related to the patterns discussion that we had on January 24th.
 * Pattern-Based Systems Engineering (PBSE), Based On S*MBSE Models
 
+## Help
+[Git Work Flow Cookbook](https://github.com/st4se/playground/wiki/Git-Work-Flow-Cookbook)
