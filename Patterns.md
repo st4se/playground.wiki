@@ -1,1 +1,26 @@
-This page will cover the patterns.
+This page will cover the patterns. The initial set of patterns identified in our January 24th face-to-face. We will continue to elaborate these patterns.
+
+We need to develop a Pattern for documenting Patterns.
+
+### Function
+* * Functional decomposition
+* * Functional allocation
+
+### Problem specification -- Requirements
+
+* * Constraints
+* * Objectives
+* * Refinement
+* * Derivation
+
+### Structure
+
+* * Structural composition
+* * Interconnection
+* * Interface definition
+
+### Behavior
+
+    ...
+
+### Analysis 
