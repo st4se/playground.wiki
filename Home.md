@@ -2,4 +2,5 @@
 
 Welcome to **ST4SE**: Semantic Technologies for Systems Engineering.
 
-This is a temporary stub to start off the project.
+The following are links to information that we have work.
+* [Composition Ontology](https://github.com/st4se/playground/wiki/Composition-Ontology)
