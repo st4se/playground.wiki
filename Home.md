@@ -6,3 +6,8 @@ The following are links to information that we have work.
 * [Composition Ontology](https://github.com/st4se/playground/wiki/Composition-Ontology) this is a common pattern and we are starting to develop an ontology in OWL
 * [ST4SE Ontology Documentation](https://github.com/st4se/playground/wiki/ST4SE-Ontology-Documentation)
 
+## Events
+We commonly have Core Team meeting on a weekly basis.
+
+We have had three face-to-face meeting, and most recent meeting was held on [January 24, 2018](https://github.com/st4se/playground/wiki/Notes-2018-01-24)
+
