@@ -15,6 +15,7 @@ We need to develop a Pattern for documenting Patterns.
 
 ### Structure
 
+* [Tree Pattern](https://github.com/st4se/playground/wiki/Tree-Pattern)
 * Structural composition
 * Interconnection
 * Interface definition
