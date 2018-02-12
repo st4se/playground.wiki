@@ -2,6 +2,10 @@ This page will cover the patterns. The initial set of patterns identified in our
 
 We need to develop a Pattern for documenting Patterns.
 
+### Abstractions
+
+* [Tree Pattern](https://github.com/st4se/playground/wiki/Tree-Pattern)
+
 ### Function
 * Functional decomposition
 * Functional allocation
@@ -15,7 +19,6 @@ We need to develop a Pattern for documenting Patterns.
 
 ### Structure
 
-* [Tree Pattern](https://github.com/st4se/playground/wiki/Tree-Pattern)
 * Structural composition
 * Interconnection
 * Interface definition
