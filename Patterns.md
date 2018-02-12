@@ -27,7 +27,9 @@ We need to develop a Pattern for documenting Patterns.
 
 ### Analysis 
 
-## Example to be Elaborate
+## Example to be Elaborated
+
+We discussed this example, and it is captured here and placed somewhere.
 
 Domain Property Range
 
