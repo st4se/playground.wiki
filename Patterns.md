@@ -4,6 +4,8 @@ We need to develop a Pattern for documenting Patterns.
 
 ### Foundational Abstractions
 
+This section represents concepts that underly one or more patterns. Things such as _Graph Theory_, _Cut Sets_ and _Transitive Closure_ may also fit into this area that needs to be elaborates.
+
 * [Tree Pattern](https://github.com/st4se/playground/wiki/Tree-Pattern)
 
 ### Function
