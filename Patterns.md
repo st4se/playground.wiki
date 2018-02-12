@@ -26,3 +26,14 @@ We need to develop a Pattern for documenting Patterns.
 ### Behavior
 
 ### Analysis 
+
+## Example to be Elaborate
+
+Domain Property Range
+
+* Domain - Component
+* Property - Performs
+* Range - Function
+
+Component Performs Function
+
