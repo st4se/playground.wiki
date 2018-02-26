@@ -6,7 +6,9 @@ Relevant guidance for ST4SE is given in:
 
 In particular clauses 4 and 6 of ISO 10241-1 are applicable; the most pertinent subclauses are provided verbatim hereafter.
 
-An ISO term and definition has the following format:
+# Basic Format of the Definition of a Term
+
+According to ISO, an entry for a term and definition consists of the following elements:
 * _term_
 * _definition phrase_
 * _note(s)_
@@ -18,7 +20,11 @@ The _definition phrase_ is a single phrase that defines the meaning of the term 
 
 Optionally, one or more notes can be added that clarify the meaning or usage of the _term_. Each note shall start with "Note _i_: " where _i_ is a sequential number.
 
-Also, optionally, one or more examples can be added that illustrate the usage of the _term_. Each example shall start with "Example _i_: " where _i_ is a sequential number. 
+Also, optionally, one or more examples can be added that illustrate the usage of the _term_. Each example shall start with "Example _i_: " where _i_ is a sequential number.
+
+# Example from ECSS (European Cooperation for Space Standardization)
+
+An example glossary of terms that complies with these principles is the [ECSS Terms and definitions](http://ecss.nl/home/ecss-glossary-terms/).
 
 # Excerpts from ISO 10241-1
 
