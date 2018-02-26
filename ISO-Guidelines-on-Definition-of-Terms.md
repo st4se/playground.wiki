@@ -21,18 +21,15 @@ single concept,</li>
   <li>every effort shall be made to avoid contradictions occurring in terminological entries in closely related
 standards,</li>
   <li>only the concepts relevant to the domain, subject or scope of the standard shall be defined, and</li>
-  </li>the form of a definition shall be such that it can replace the term in context (i.e. principle of substitution).
-Meanwhile, although the fulfilment of this basic principle is the objective of the standardization of terms and
-definitions, it is acknowledged that there are many cases across different domains or subjects where several
-terms correspond to a given concept and where several concepts are represented by the same term (i.e. a
-homograph).</li>
+  </li>the form of a definition shall be such that it can replace the term in context (i.e. principle of substitution). Meanwhile, although the fulfilment of this basic principle is the objective of the standardization of terms and definitions, it is acknowledged that there are many cases across different domains or subjects where several
+terms correspond to a given concept and where several concepts are represented by the same term (i.e. a homograph).</li>
 </ol>
 
 ## 6.4.3 Requirements in definitions
 
 A definition shall not take the form of, or contain, a requirement.
 
-NOTE The ISO/IEC Directives, Part 2[3], defines a requirement as an “expression in the content of a document
+NOTE The [ISO/IEC Directives, Part 2](https://isotc.iso.org/livelink/livelink?func=ll&objId=4230456&objAction=browse&sort=subtype), defines a requirement as an “expression in the content of a document
 conveying criteria to be fulfilled if compliance with the document is to be claimed and from which no deviation is permitted”.
 
 ## 6.4.4 Preferred type of definition
