@@ -6,7 +6,7 @@ Relevant guidance for ST4SE is given in:
 * [ISO Vocabularies and terminologies - Best practices](https://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230767/Vocab_Best_practices.pdf?nodeid=18570065&vernum=-2)
 * [ISO 10241-1 "Terminological entries in standards - Part 1: General requirements and examples of presentation"](http://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230450/4230457/ISO_10241-1_Terminological_entries_in_standards_--_Part_1__General_requirements_and_examples_of_presentation.pdf?nodeid=4230532&vernum=-2).
 
-In particular clauses 4 and 6 "". The most pertinent subclauses are provided here verbatim:
+In particular clauses 4 and 6 of ISO 10241-1 are applicable; the most pertinent subclauses are provided verbatim hereafter.
 
 # 4.1 General principles
 
