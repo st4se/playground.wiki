@@ -11,12 +11,15 @@ In particular clauses 4 and 6 of ISO 10241-1 are applicable; the most pertinent 
 According to ISO, an entry for a term and definition consists of the following elements:
 * _term_
 * _definition phrase_
+* _source_
 * _note(s)_
 * _example(s)_
 
 Here the _term_ is the term itself.
 
 The _definition phrase_ is a single phrase that defines the meaning of the term and shall adhere to the so-called _principle of substitution_, which means that in any sentence where the _term_ is used it can be replaced by the _definition phrase_. The resulting sentence shall be grammatically correct and retain the same meaning as the original sentence with the _term_.
+
+The _source_ is a citation to the reference source for the definition.
 
 Optionally, one or more notes can be added that clarify the meaning or usage of the _term_. Each note shall start with "Note _i_: " where _i_ is a sequential number.
 
