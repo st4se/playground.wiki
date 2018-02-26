@@ -26,7 +26,7 @@ Also, optionally, one or more examples can be added that illustrate the usage of
 
 All terms and definitions appearing in ISO standards can be found in the [ISO Online Browsing Platform](https://www.iso.org/obp/ui/). Enter a term in search box, click the "Terms & Definitions" radio button, and execute the search.
 
-Another example glossary of terms that complies (largely) with these principles are the [ECSS Terms and Definitions](http://ecss.nl/home/ecss-glossary-terms/) which are part of the [ECSS (European Cooperation for Space Standardization)]( http://ecss.nl/) set of standards.
+Another example glossary of terms that complies (largely) with these principles are the [ECSS Terms and Definitions](http://ecss.nl/home/ecss-glossary-terms/) which are part of the [European Cooperation for Space Standardization (ECSS)]( http://ecss.nl/) set of standards.
 
 # Excerpts from ISO 10241-1
 
