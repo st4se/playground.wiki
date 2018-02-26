@@ -2,14 +2,15 @@
 
 [ISO](https://www.iso.org/) provides an extensive set of principles and rules for drafting standards.
 
-Some principles described in [ISO 10241-1](http://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230450/4230457/ISO_10241-1_Terminological_entries_in_standards_--_Part_1__General_requirements_and_examples_of_presentation.pdf?nodeid=4230532&vernum=-2) "Terminological entries in standards - Part 1: General requirements and examples of presentation" 
-are beneficial to the natural language definitions of ST4SE concepts.
+Relevant guidance for ST4SE is given in:
+* [ISO Vocabularies and terminologies - Best practices](https://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230767/Vocab_Best_practices.pdf?nodeid=18570065&vernum=-2)
+* [ISO 10241-1 "Terminological entries in standards - Part 1: General requirements and examples of presentation"](http://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230450/4230457/ISO_10241-1_Terminological_entries_in_standards_--_Part_1__General_requirements_and_examples_of_presentation.pdf?nodeid=4230532&vernum=-2).
 
-In particular the claus 6 "Requirements for the content and drafting of terminological entries". The most pertinent subclauses are provided here verbatim:
+In particular clauses 4 and 6 "". The most pertinent subclauses are provided here verbatim:
 
 # 4.1 General principles
 
-## 4.1.1
+### 4.1.1
 
 In terminology work, a basic principle is that one designation (i.e. term, symbol or appellation) corresponds to one concept and only one concept corresponds to one designation in a given domain or subject in a given language. The respect of this principle facilitates the structuring of concepts and the selection of appropriate preferred
 designations (i.e. preferred terms, preferred symbols or preferred appellations). Accordingly, in terminology
@@ -25,16 +26,18 @@ standards,</li>
 terms correspond to a given concept and where several concepts are represented by the same term (i.e. a homograph).</li>
 </ol>
 
-# 6.4 Definitions
+# 6 Requirements for the content and drafting of terminological entries
 
-## 6.4.3 Requirements in definitions
+## 6.4 Definitions
+
+### 6.4.3 Requirements in definitions
 
 A definition shall not take the form of, or contain, a requirement.
 
 NOTE The [ISO/IEC Directives, Part 2](https://isotc.iso.org/livelink/livelink?func=ll&objId=4230456&objAction=browse&sort=subtype), defines a requirement as an “expression in the content of a document
 conveying criteria to be fulfilled if compliance with the document is to be claimed and from which no deviation is permitted”.
 
-## 6.4.4 Preferred type of definition
+### 6.4.4 Preferred type of definition
 
 A definition shall consist of a single phrase specifying the concept and, if possible, reflecting the position of the
 concept in the concept system. This requirement can best be met by using intensional definitions. In an
@@ -42,7 +45,7 @@ intensional definition, a basic part states the superordinate concept to which t
 second part enumerates the delimiting characteristics which distinguish this concept from its coordinate
 concepts (see [ISO 704](https://www.iso.org/standard/38109.html) and [ISO 1087-1](https://www.iso.org/standard/20057.html) for further information).
 
-## 6.4.5 Applying the principle of substitution
+### 6.4.5 Applying the principle of substitution
 
 The principle of substitution as mentioned in 4.1.1 d) shall be applicable in both directions.
 
@@ -56,9 +59,9 @@ shall be used; to define a singular noun, the singular shall be used.</li>
 neither shall it take the form “/term/ is...” or “/term/ means ...”.</li>
 </ol>
 
-## 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
+### 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
 
-### 6.4.6.1
+#### 6.4.6.1
 
 In order to avoid duplication, reference to standardized definitions in other standards shall be
 used wherever possible instead of repeating a definition. In cases where the repetition of a definition is
@@ -75,7 +78,7 @@ terms defined in the same standard or another standard. In this case, and where 
 changes in presentation, a reference to the source shall be specified in accordance with 6.8 and Clause 7.
 Subtle specificities in the usage of a definition may be explained in a note to entry (see 6.7).
 
-### 6.4.6.2
+#### 6.4.6.2
 
 If an adaptation involves restructuring a definition, for example because the concept systems are
 not compatible, the definition shall be considered to have been modified. In this case, an indication of the
@@ -83,13 +86,13 @@ modification shall follow the indication of the source, in accordance with 6.8.
 The rules for dealing with major modifications necessary for existing or emerging major conceptual deviations
 are provided in 6.9.2.
 
-## 6.4.7 References to terms and symbols in definitions
+### 6.4.7 References to terms and symbols in definitions
 
 Preferred terms and symbols used within definitions shall be cited verbatim, although they may be adapted to
 follow the rules of the respective language. To make this transparent to the user, the following rules of
 referencing shall be respected.
 
-<ol type="">
+<ol type="a">
   <li>A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry number.</li>
   <li>A preferred term representing a given concept defined in another document may be highlighted and followed by the indication of the source followed by, if known, the entry number of the standardized terminological entry in that source.</li>
   <li>A symbol standardized elsewhere in the same standard shall be represented in the style conventionally used in running text and may be followed by its entry number.</li>
