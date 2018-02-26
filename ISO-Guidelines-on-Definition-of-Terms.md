@@ -9,20 +9,24 @@ In particular the claus 6 "Requirements for the content and drafting of terminol
 
 # 4.1 General principles
 
-## 4.1.1 In terminology work, a basic principle is that one designation (i.e. term, symbol or appellation) corresponds to one concept and only one concept corresponds to one designation in a given domain or subject in a given language. The respect of this principle facilitates the structuring of concepts and the selection of appropriate preferred
+## 4.1.1
+
+In terminology work, a basic principle is that one designation (i.e. term, symbol or appellation) corresponds to one concept and only one concept corresponds to one designation in a given domain or subject in a given language. The respect of this principle facilitates the structuring of concepts and the selection of appropriate preferred
 designations (i.e. preferred terms, preferred symbols or preferred appellations). Accordingly, in terminology
 standardization
 
-a. every effort shall be made to avoid use of a single term for multiple concepts and multiple terms for a
-single concept,
-b. every effort shall be made to avoid contradictions occurring in terminological entries in closely related
-standards,
-c. only the concepts relevant to the domain, subject or scope of the standard shall be defined, and
-d. the form of a definition shall be such that it can replace the term in context (i.e. principle of substitution).
+<ol type="a">
+  <li>every effort shall be made to avoid use of a single term for multiple concepts and multiple terms for a
+single concept,</li>
+  <li>every effort shall be made to avoid contradictions occurring in terminological entries in closely related
+standards,</li>
+  <li>only the concepts relevant to the domain, subject or scope of the standard shall be defined, and</li>
+  </li>the form of a definition shall be such that it can replace the term in context (i.e. principle of substitution).
 Meanwhile, although the fulfilment of this basic principle is the objective of the standardization of terms and
 definitions, it is acknowledged that there are many cases across different domains or subjects where several
 terms correspond to a given concept and where several concepts are represented by the same term (i.e. a
-homograph).
+homograph).</li>
+</ol>
 
 ## 6.4.3 Requirements in definitions
 
@@ -45,10 +49,13 @@ The principle of substitution as mentioned in 4.1.1 d) shall be applicable in bo
 
 The form of a definition shall be such that it can replace the term in context. Additional information shall be
 given only in examples or notes to entry. Therefore, the following rules shall be respected.
-a) The definition shall have the same grammatical form as the term. Thus, to define a verb, a verbal phrase
-shall be used; to define a singular noun, the singular shall be used.
-b) The definition shall not begin with an expression such as “term used to describe” or “term denoting”;
-neither shall it take the form “/term/ is...” or “/term/ means ...”.
+
+<ol type="a">
+  <li>The definition shall have the same grammatical form as the term. Thus, to define a verb, a verbal phrase
+shall be used; to define a singular noun, the singular shall be used.</li>
+  <li>The definition shall not begin with an expression such as “term used to describe” or “term denoting”;
+neither shall it take the form “/term/ is...” or “/term/ means ...”.</li>
+</ol>
 
 ## 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
 
