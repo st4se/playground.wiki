@@ -58,7 +58,9 @@ neither shall it take the form “/term/ is...” or “/term/ means ...”.</li
 
 ## 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
 
-6.4.6.1 In order to avoid duplication, reference to standardized definitions in other standards shall be
+### 6.4.6.1
+
+In order to avoid duplication, reference to standardized definitions in other standards shall be
 used wherever possible instead of repeating a definition. In cases where the repetition of a definition is
 considered necessary (for example, for the sake of user-friendliness), the citation shall be verbatim and
 utmost care shall be taken to ensure completeness and correctness, and to avoid errors and inconsistencies,
@@ -73,7 +75,9 @@ terms defined in the same standard or another standard. In this case, and where 
 changes in presentation, a reference to the source shall be specified in accordance with 6.8 and Clause 7.
 Subtle specificities in the usage of a definition may be explained in a note to entry (see 6.7).
 
-6.4.6.2 If an adaptation involves restructuring a definition, for example because the concept systems are
+### 6.4.6.2
+
+If an adaptation involves restructuring a definition, for example because the concept systems are
 not compatible, the definition shall be considered to have been modified. In this case, an indication of the
 modification shall follow the indication of the source, in accordance with 6.8.
 The rules for dealing with major modifications necessary for existing or emerging major conceptual deviations
@@ -85,19 +89,13 @@ Preferred terms and symbols used within definitions shall be cited verbatim, alt
 follow the rules of the respective language. To make this transparent to the user, the following rules of
 referencing shall be respected.
 
-a. A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry
-number.
-
-b. A preferred term representing a given concept defined in another document may be highlighted and
-followed by the indication of the source followed by, if known, the entry number of the standardized
-terminological entry in that source.
-
-c. A symbol standardized elsewhere in the same standard shall be represented in the style conventionally
-used in running text and may be followed by its entry number.
-
-d. A symbol representing a given concept defined in another document shall be represented in the style
-conventionally used in running text and may be followed by the indication of the source followed by, if
-known, the entry number of the standardized terminological entry in that source.
+<ol type="">
+  <li>A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry number.</li>
+  <li>A preferred term representing a given concept defined in another document may be highlighted and followed by the indication of the source followed by, if known, the entry number of the standardized terminological entry in that source.</li>
+  <li>A symbol standardized elsewhere in the same standard shall be represented in the style conventionally used in running text and may be followed by its entry number.</li>
+  <li>A symbol representing a given concept defined in another document shall be represented in the style conventionally used in running text and may be followed by the indication of the source followed by, if known, the entry number of the standardized terminological entry in that source.
+</li>
+</ol>
 
 When a term standardized in a terminological entry is cited within a definition in a terminological entry of a
 different standard, the term may be highlighted. The first occurrence of the term may be followed by the
