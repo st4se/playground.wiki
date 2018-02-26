@@ -1,22 +1,32 @@
-ST4SE Composition Ontology
+# Name: ST4SE Composition Ontology
 
-Name:
+## IRI:
 
+Scope: The scope of this ontology is the framework of concepts necessary and sufficient to represent, for systems engineering life cycle purposes, composition. This includes not only the idea that a system is composed of components, but that certain other entities (for example, interfaces) can likewise be composed of smaller entities. 
 
-IRI:
+## Intent:  The common idea reflected by all these cases is called composition.
 
-Scope:
+## Copyright:
 
+## Version:
+
+## Imported Ontologies:
+
+## Ontology Constituent Entities:
+
+### Classes:
+  
+#### Containing Entity: 
+Language Definition:
+Definition Source:
 Intent:
+Formal Definition: 
 
-Copyright:
+#### Contained Entity: 
 
-Version:
+Language Definition:
+Definition Source:
+Intent:
+Formal Definition: 
+### Relations: Object/Data Properties:
 
-Imported Ontologies:
-
-Ontology Constituent Entities:
-
-Classes:
-
-Relations: Object/Data Properties
