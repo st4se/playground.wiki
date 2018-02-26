@@ -22,6 +22,7 @@ The common idea reflected by all these cases is called composition.
 
 ##### Class Identifier
 ##### Natural Language Definition:
+The role played by an entity in a relationship with two or more other entities, in which the Containing Entity is said to be composed of the other entities.
 ##### Definition Source:
 ##### Intent:
 ##### Formal Definition: 
@@ -30,6 +31,7 @@ The common idea reflected by all these cases is called composition.
 
 ##### Class Identifier
 ##### Natural Language Definition:
+The role played by an entity in a relationship with another entity, in which the other entity is said to be composesd of entities that include the Contained Entity. 
 ##### Definition Source:
 ##### Intent:
 ##### Formal Definition:
