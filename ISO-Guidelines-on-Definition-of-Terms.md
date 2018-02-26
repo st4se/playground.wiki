@@ -7,6 +7,23 @@ are beneficial to the natural language definitions of ST4SE concepts.
 
 In particular the claus 6 "Requirements for the content and drafting of terminological entries". The most pertinent subclauses are provided here verbatim:
 
+# 4.1 General principles
+
+## 4.1.1 In terminology work, a basic principle is that one designation (i.e. term, symbol or appellation) corresponds to one concept and only one concept corresponds to one designation in a given domain or subject in a given language. The respect of this principle facilitates the structuring of concepts and the selection of appropriate preferred
+designations (i.e. preferred terms, preferred symbols or preferred appellations). Accordingly, in terminology
+standardization
+
+a. every effort shall be made to avoid use of a single term for multiple concepts and multiple terms for a
+single concept,
+b. every effort shall be made to avoid contradictions occurring in terminological entries in closely related
+standards,
+c. only the concepts relevant to the domain, subject or scope of the standard shall be defined, and
+d. the form of a definition shall be such that it can replace the term in context (i.e. principle of substitution).
+Meanwhile, although the fulfilment of this basic principle is the objective of the standardization of terms and
+definitions, it is acknowledged that there are many cases across different domains or subjects where several
+terms correspond to a given concept and where several concepts are represented by the same term (i.e. a
+homograph).
+
 ## 6.4.3 Requirements in definitions
 
 A definition shall not take the form of, or contain, a requirement.
@@ -20,7 +37,7 @@ A definition shall consist of a single phrase specifying the concept and, if pos
 concept in the concept system. This requirement can best be met by using intensional definitions. In an
 intensional definition, a basic part states the superordinate concept to which the concept belongs, and a
 second part enumerates the delimiting characteristics which distinguish this concept from its coordinate
-concepts (see ISO 704 and ISO 1087-1[5] for further information).
+concepts (see [ISO 704](https://www.iso.org/standard/38109.html) and [ISO 1087-1](https://www.iso.org/standard/20057.html) for further information).
 
 ## 6.4.5 Applying the principle of substitution
 
