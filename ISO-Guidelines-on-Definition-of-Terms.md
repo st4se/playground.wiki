@@ -1,12 +1,26 @@
-# Summary from ISO 10241-1
-
 [ISO](https://www.iso.org/) provides an extensive set of principles and rules for drafting standards.
 
 Relevant guidance for ST4SE is given in:
-* [ISO Vocabularies and terminologies - Best practices](https://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230767/Vocab_Best_practices.pdf?nodeid=18570065&vernum=-2)
+* [ISO Vocabularies and terminologies - Best practices](https://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230767/Vocab_Best_practices.pdf?nodeid=18570065&vernum=-2),
 * [ISO 10241-1 "Terminological entries in standards - Part 1: General requirements and examples of presentation"](http://isotc.iso.org/livelink/livelink/fetch/2000/2122/4230450/4230457/ISO_10241-1_Terminological_entries_in_standards_--_Part_1__General_requirements_and_examples_of_presentation.pdf?nodeid=4230532&vernum=-2).
 
 In particular clauses 4 and 6 of ISO 10241-1 are applicable; the most pertinent subclauses are provided verbatim hereafter.
+
+An ISO term and definition has the following format:
+* _term_
+* _definition phrase_
+* _note(s)_
+* _example(s)_
+
+Here the _term_ is the term itself.
+
+The _definition phrase_ is a single phrase that defines the meaning of the term and shall adhere to the so-called _principle of substitution_, which means that in any sentence where the _term_ is used it can be replaced by the _definition phrase_. The resulting sentence shall be grammatically correct and retain the same meaning as the original sentence with the _term_.
+
+Optionally, one or more notes can be added that clarify the meaning or usage of the _term_. Each note shall start with "Note _i_: " where _i_ is a sequential number.
+
+Also, optionally, one or more examples can be added that illustrate the usage of the _term_. Each example shall start with "Example _i_: " where _i_ is a sequential number. 
+
+# Excerpts from ISO 10241-1
 
 # 4.1 General principles
 
