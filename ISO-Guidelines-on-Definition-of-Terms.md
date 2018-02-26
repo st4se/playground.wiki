@@ -33,7 +33,7 @@ shall be used; to define a singular noun, the singular shall be used.
 b) The definition shall not begin with an expression such as “term used to describe” or “term denoting”;
 neither shall it take the form “/term/ is...” or “/term/ means ...”.
 
-6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
+## 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
 
 6.4.6.1 In order to avoid duplication, reference to standardized definitions in other standards shall be
 used wherever possible instead of repeating a definition. In cases where the repetition of a definition is
@@ -62,14 +62,17 @@ Preferred terms and symbols used within definitions shall be cited verbatim, alt
 follow the rules of the respective language. To make this transparent to the user, the following rules of
 referencing shall be respected.
 
-a) A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry
+a. A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry
 number.
-b) A preferred term representing a given concept defined in another document may be highlighted and
+
+b. A preferred term representing a given concept defined in another document may be highlighted and
 followed by the indication of the source followed by, if known, the entry number of the standardized
 terminological entry in that source.
-c) A symbol standardized elsewhere in the same standard shall be represented in the style conventionally
+
+c. A symbol standardized elsewhere in the same standard shall be represented in the style conventionally
 used in running text and may be followed by its entry number.
-d) A symbol representing a given concept defined in another document shall be represented in the style
+
+d. A symbol representing a given concept defined in another document shall be represented in the style
 conventionally used in running text and may be followed by the indication of the source followed by, if
 known, the entry number of the standardized terminological entry in that source.
 
