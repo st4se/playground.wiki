@@ -25,19 +25,59 @@ concepts (see ISO 704 and ISO 1087-1[5] for further information).
 ## 6.4.5 Applying the principle of substitution
 
 The principle of substitution as mentioned in 4.1.1 d) shall be applicable in both directions.
+
 The form of a definition shall be such that it can replace the term in context. Additional information shall be
 given only in examples or notes to entry. Therefore, the following rules shall be respected.
 a) The definition shall have the same grammatical form as the term. Thus, to define a verb, a verbal phrase
 shall be used; to define a singular noun, the singular shall be used.
 b) The definition shall not begin with an expression such as “term used to describe” or “term denoting”;
 neither shall it take the form “/term/ is...” or “/term/ means ...”.
+
 6.4.6 Avoidance of duplication, citation and adaptation of definitions, and modification of definitions
+
 6.4.6.1 In order to avoid duplication, reference to standardized definitions in other standards shall be
 used wherever possible instead of repeating a definition. In cases where the repetition of a definition is
 considered necessary (for example, for the sake of user-friendliness), the citation shall be verbatim and
 utmost care shall be taken to ensure completeness and correctness, and to avoid errors and inconsistencies,
 unless there is good justification to change it as explained in 6.4.6.2.
+
 If a cited definition needs to be adapted either for conformity with the requirements of this part of ISO 10241 or
 when adding terminological data in a new language to an existing terminological entry, such modification shall
 be kept to a minimum.
 
+When citing a definition from a different standard, it might be necessary to adapt cross-references to other
+terms defined in the same standard or another standard. In this case, and where modification concerns only
+changes in presentation, a reference to the source shall be specified in accordance with 6.8 and Clause 7.
+Subtle specificities in the usage of a definition may be explained in a note to entry (see 6.7).
+
+6.4.6.2 If an adaptation involves restructuring a definition, for example because the concept systems are
+not compatible, the definition shall be considered to have been modified. In this case, an indication of the
+modification shall follow the indication of the source, in accordance with 6.8.
+The rules for dealing with major modifications necessary for existing or emerging major conceptual deviations
+are provided in 6.9.2.
+
+## 6.4.7 References to terms and symbols in definitions
+
+Preferred terms and symbols used within definitions shall be cited verbatim, although they may be adapted to
+follow the rules of the respective language. To make this transparent to the user, the following rules of
+referencing shall be respected.
+
+a) A preferred term defined elsewhere in the same standard may be highlighted and followed by its entry
+number.
+b) A preferred term representing a given concept defined in another document may be highlighted and
+followed by the indication of the source followed by, if known, the entry number of the standardized
+terminological entry in that source.
+c) A symbol standardized elsewhere in the same standard shall be represented in the style conventionally
+used in running text and may be followed by its entry number.
+d) A symbol representing a given concept defined in another document shall be represented in the style
+conventionally used in running text and may be followed by the indication of the source followed by, if
+known, the entry number of the standardized terminological entry in that source.
+
+When a term standardized in a terminological entry is cited within a definition in a terminological entry of a
+different standard, the term may be highlighted. The first occurrence of the term may be followed by the
+indication of the source followed by, if known, the terminological entry number in the other standard.
+
+Because the character style of symbols is meaningful, they cannot be highlighted using bold, italic, bold italic
+and certain other style conventions without changing their meaning. If it is required to indicate the normative
+status of a symbol, this shall be by some other means (e.g. by other forms of highlighting such as shading, by
+using a verbal expression indicating its normative status, etc.).
