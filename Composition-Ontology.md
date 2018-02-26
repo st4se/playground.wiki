@@ -17,16 +17,20 @@ Scope: The scope of this ontology is the framework of concepts necessary and suf
 ### Classes:
   
 #### Containing Entity: 
-Language Definition:
-Definition Source:
-Intent:
-Formal Definition: 
+
+##### Class Identifier
+##### Natural Language Definition:
+##### Definition Source:
+##### Intent:
+##### Formal Definition: 
 
 #### Contained Entity: 
 
-Language Definition:
-Definition Source:
-Intent:
-Formal Definition: 
+##### Class Identifier
+##### Natural Language Definition:
+##### Definition Source:
+##### Intent:
+##### Formal Definition:
+
 ### Relations: Object/Data Properties:
 
