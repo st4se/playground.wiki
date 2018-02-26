@@ -47,7 +47,7 @@ concepts (see [ISO 704](https://www.iso.org/standard/38109.html) and [ISO 1087-1
 
 ### 6.4.5 Applying the principle of substitution
 
-The principle of substitution as mentioned in 4.1.1 d) shall be applicable in both directions.
+The principle of substitution as mentioned in [4.1.1 d)](#411) shall be applicable in both directions.
 
 The form of a definition shall be such that it can replace the term in context. Additional information shall be
 given only in examples or notes to entry. Therefore, the following rules shall be respected.
