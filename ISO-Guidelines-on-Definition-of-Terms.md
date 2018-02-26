@@ -22,9 +22,7 @@ Optionally, one or more notes can be added that clarify the meaning or usage of 
 
 Also, optionally, one or more examples can be added that illustrate the usage of the _term_. Each example shall start with "Example _i_: " where _i_ is a sequential number.
 
-# Example from ECSS (European Cooperation for Space Standardization)
-
-An example glossary of terms that complies with these principles is the [ECSS Terms and definitions](http://ecss.nl/home/ecss-glossary-terms/).
+An example glossary of terms that complies with these principles are the [ECSS Terms and Definitions](http://ecss.nl/home/ecss-glossary-terms/) which are part of the [ECSS (European Cooperation for Space Standardization)]( http://ecss.nl/) set of standards.
 
 # Excerpts from ISO 10241-1
 
