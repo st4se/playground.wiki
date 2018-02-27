@@ -4,7 +4,7 @@ Conversely, given an entity of an ontology, it can be asked if the representatio
 
 Example
 -------
-Entity Name: partOf
+Entity Name: isPartOf
 
 Intent: To represent entities and their parts
 
