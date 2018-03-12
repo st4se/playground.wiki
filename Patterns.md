@@ -45,3 +45,5 @@ Component Performs Function
 1. [Amino Acid Pattern](https://github.com/st4se/playground/wiki/Amino-acid-pattern)
 2. A distributed network consisting of an arbitrary collection of ordinary nodes together with nodes, which I will call routers. Each node is reachable through at least one collection of router.
 3. One can define a Mission context as a pattern. The mission context has a terrain, weather, laws of physics, and one or more systems of interest. A system such as a satellite and ground system may be distributed.
+4. [Ontology Design Patterns for Semantic Web Content](https://link.springer.com/chapter/10.1007/11574620_21)
+5. [Towards a simple but useful ontology design pattern representation language](http://ceur-ws.org/Vol-2043/paper-09.pdf)
