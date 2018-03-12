@@ -41,3 +41,5 @@ Domain Property Range
 
 Component Performs Function
 
+### Other Examples
+* [Amino Acid Pattern](https://github.com/st4se/playground/wiki/Amino-acid-pattern)
