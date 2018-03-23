@@ -18,7 +18,7 @@ Note that structural compositions may have different interpretations in differen
 
 # Participants
 
-[A listing of the classes and data properties used in the pattern and their roles in it.]
+The only class that participates in Structural Composition is _mission:Component_ (and, of course, any of its subclasses). No data properties are required, but any identifying properties (e.g., name) or properties pertinent to a particular compositional viewpoint (e.g., mass) may participate.
 
 # Collaboration
 
@@ -27,6 +27,10 @@ Note that structural compositions may have different interpretations in differen
 # Consequences
 
 [A description of the results, side effects, and trade offs caused by using the pattern.]
+
+# Implementation
+
+[A description of an implementation of the pattern; the solution part of the pattern.]
 
 # Known Uses
 
