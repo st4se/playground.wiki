@@ -30,6 +30,10 @@
 
 [A description of the results, side effects, and trade offs caused by using the pattern.]
 
+# Implementation
+
+[A description of TBox and ABox implementations of the pattern in OWL 2 DL.]
+
 # Known Uses
 
 [Examples of real usages of the pattern.]
