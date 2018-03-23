@@ -12,21 +12,25 @@ Many system properties of interest (e.g., mass, cost) can be defined recursively
 
 Note that structural compositions may have different interpretations in different contexts. For example a system may be decomposed into its physical parts, their parts, etc., as part of an assembly bill of materials. Alternatively, it may be decomposed into abstract performers of function where the parts do not necessarily represent physically distinct elements, but groupings of related function, e.g., attitude control, telecommunications, propulsion, etc. These two viewpoints are each a valid application of Structural Composition, but they are distinct uses of the pattern with distinct interpretations.
 
+A key distinction of Structural Composition is that each node in the composition may be a part of at most one containing node. The underlying mathematical representation is a [_directed rooted tree_](https://en.wikipedia.org/wiki/Tree_(graph_theory)#Rooted_tree), or _out-tree_.
+
 # Structure
 
-[A graphical representation of the pattern.]
+[We'll have to decide on some graphical conventions.]
 
 # Participants
 
-The only class that participates in Structural Composition is _mission:Component_ (and, of course, any of its subclasses). No data properties are required, but any identifying properties (e.g., name) or properties pertinent to a particular compositional viewpoint (e.g., mass) may participate.
+The only class that participates in Structural Composition is _mission:Component_ (and, of course, its subclasses). No data properties are required, but any identifying properties (e.g., name) or properties pertinent to a particular compositional viewpoint (e.g., mass) may participate.
 
 # Collaboration
 
-[A description of object properties in the pattern and what they mean.]
+The only object property that participates in Structural Composition is base:contains (and, of course, its subproperties).
 
 # Consequences
 
-[A description of the results, side effects, and trade offs caused by using the pattern.]
+The most important benefit of using the Structural Composition pattern (where applicable) is that well-formedness of the pattern is enforced by semantic constraints of the fundamental property: _base:contains_ is _inverse functional_, which implies that a _mission:Component_ can be contained in at most one other _mission:Component_. Any violation of this constraint will be detected by an OWL reasoner.
+
+A further benefit is that any property that can be defined recursively can be implemented concisely through the composition of a generic depth-first traversal function that is independent of any particular calculation with a function specific to that property. For example, "the mass of the parent is the sum of the masses of its 
 
 # Implementation
 
