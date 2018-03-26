@@ -24,7 +24,7 @@ The only class that participates in Structural Composition is _mission:Component
 
 # Collaboration
 
-The only object property that participates in Structural Composition is base:contains (and, of course, its subproperties).
+The only object property that participates in Structural Composition is _base:contains_ (and, of course, its subproperties).
 
 # Consequences
 
