@@ -51,6 +51,19 @@ SubClassOf(my:ParentComponent ObjectSomeValuesFrom(base:contains my:ChildCompone
 
 ## ABox Interpretation
 
+```
+# Create named individuals of mission:Component for parent and children
+
+ClassAssertion(mission:Component my:parentComponent)
+ClassAssertion(mission:Component my:childComponent1)
+ClassAssertion(mission:Component my:childComponent2)
+
+# Parent contains children
+
+ObjectPropertyAssertion(base:contains my:parentComponent my:childComponent1)
+ObjectPropertyAssertion(base:contains my:parentComponent my:childComponent2)
+```
+
 # Known Uses
 
 [Examples of real usages of the pattern.]
