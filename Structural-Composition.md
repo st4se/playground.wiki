@@ -28,9 +28,9 @@ The only object property that participates in Structural Composition is base:con
 
 # Consequences
 
-The most important benefit of using the Structural Composition pattern (where applicable) is that well-formedness of the pattern is enforced by semantic constraints of the fundamental property: _base:contains_ is _inverse functional_, which implies that a _mission:Component_ can be contained in at most one other _mission:Component_. Any violation of this constraint will be detected by an OWL reasoner.
+One important benefit of using the Structural Composition pattern (where applicable) is that well-formedness of the pattern is enforced by semantic constraints of the fundamental property: _base:contains_ is _inverse functional_, which implies that a _mission:Component_ can be contained in at most one other _mission:Component_. Any violation of this constraint will be detected by an OWL reasoner.
 
-A further benefit is that any property that can be defined recursively can be implemented concisely through the composition of a generic depth-first traversal function that is independent of any particular calculation with a function specific to that property. For example, "the mass of the parent is the sum of the masses of its 
+A further benefit is that any property that can be defined recursively can be computed concisely and efficiently by exploiting the fact that a tree is a recursive structure. For example, "the mass of the parent is the sum of the masses of its children" can be written a just a few lines of any modern programming language. Contrast with a spreadsheet implementation in which the summing algorithm must be repeated for every component, perhaps thousands of times.
 
 # Implementation
 
