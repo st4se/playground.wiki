@@ -23,7 +23,7 @@ Ontological Competency Questions:
 
 # Questions 
 ### Which (existing) systems/components meet requirements?
-Intent - As part of a trade space analysis find existing systems.components that meet requirements.
+Intent - As part of a trade space analysis find existing systems/components that meet requirements.
 
 ### Which requirements refer to or delineate a certain quality?
 
