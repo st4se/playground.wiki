@@ -21,7 +21,7 @@ Ontological Competency Questions:
 * What’s the difference between parthood and spatial inclusion?
 * What’s the difference between parts and components? How are they related?
 
-
+# Questions 
 ## Which (existing) systems/components meet requirements?
 Intent - As part of a trade space analysis find existing systems.components that meet requirements.
 
