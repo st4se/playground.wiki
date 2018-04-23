@@ -19,7 +19,7 @@ See https://www.incose.org/AboutSE/SEStandards
 See https://www.iso.org/standard/63711.html (Purchase price: CHF 198 = USD 202)
 
 ### OMG SysML
-SysML - Systems Modeling Language  
+SysML - Systems Modeling Language, Object Management Group  
 See http://www.omgsysml.org
 
 ## Books
