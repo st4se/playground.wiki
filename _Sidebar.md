@@ -1,3 +1,3 @@
-# Shortcuts
+# Table of Contents
 * [[Notions]]
 * [[Patterns]]
