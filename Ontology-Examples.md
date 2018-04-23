@@ -7,3 +7,4 @@ This is a log in using the OpenMBEE View Editor to the [Example JPL Ontology for
 * Log in with user id: openmbeeguest and password: guest
 * Select Org: Surrogate Pilot
 * Select Project: SET_Framework_Surrogate_mrb2
+* Select the Item from the Tree: SE Transformation Surrogate Pilot Project
