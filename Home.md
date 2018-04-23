@@ -8,6 +8,7 @@ The following are links to information that we have work.
 * [Patterns](https://github.com/st4se/playground/wiki/Patterns)
 * [Example Patterns from JPL IMCE](https://github.com/st4se/playground/wiki/Example-Patterns-from-JPL-IMCE)
 * [[ISO Guidelines on Definition of Terms]]
+* [Ontology Examples](https://github.com/st4se/playground/wiki/Ontology-Examples)
 
 ## Events
 We commonly have Core Team meeting on a weekly basis.
