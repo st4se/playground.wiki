@@ -1,2 +1,3 @@
-[[Notions]]
-[[Patterns]]
+# Shortcuts
+* [[Notions]]
+* [[Patterns]]
