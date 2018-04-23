@@ -14,7 +14,7 @@ NASA Systems Engineering Handbook, revision 2
 See https://www.nasa.gov/connect/ebooks/nasa-systems-engineering-handbook
 
 ### ECSS-E-ST-10C Rev.1
-System engineering general requirements, 2017-02-15  
+System engineering general requirements, 2017-02-15, European Cooperation for Space Standardization  
 See http://ecss.nl/standard/ecss-e-st-10c-rev-1-system-engineering-general-requirements-15-february-2017/  
 Note: Simple registration is necessary.
 
