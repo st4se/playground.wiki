@@ -1,0 +1,1 @@
+# Example Patterns from JPL IMCE
