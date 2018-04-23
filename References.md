@@ -35,4 +35,6 @@ Sanford Friedenthal, Alan Moore, Rick Steiner, "A Practical Guide to SysML, The 
 
 ## Web Resources
 
-
+### SEBoK - Systems Engineering Body of Knowledge
+See http://www.sebokwiki.org/  
+See also http://www.sebokwiki.org/wiki/Category:Primary_Reference for a list of Primary References
