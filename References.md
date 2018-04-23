@@ -20,6 +20,9 @@ Note: Simple registration is necessary.
 
 ## Books
 
+### SysML Guide
+Sanford Friedenthal, Alan Moore, Rick Steiner, "A Practical Guide to SysML, The Systems Modeling Language", Third Edition, 2015, Morgan Kaufmann, ISBN 978-0-12-800202-5
+
 ### Arcadia Methodology
 Jean-Luc Voirin, "Model-based System and Architecture Engineering with the Arcadia Method", 1st Edition, 2017-11-22,  
 ISTE Press - Elsevier, see https://www.elsevier.com/books/model-based-system-and-architecture-engineering-with-the-arcadia-method/voirin/978-1-78548-169-7  
