@@ -22,7 +22,7 @@ Illustrates the movement of discrete (Item) and non-discrete (Flow) matter or en
 ## Interface {transfersIn, transfersOut} {Item, Flow}
 Illustrates the movement of Items and Flow across Interfaces.
 ## Requirement Specification
-## Requirement specifies (Constraint constrains Property)
+### Requirement specifies (Constraint constrains Property)
 Relates a requirement to a formal Constraint on a Property.
 ### Requirement specifies (Component contains Component)
 Syntactic form of a Requirement specifying compositional structure.
