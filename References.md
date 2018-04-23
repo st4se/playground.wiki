@@ -4,8 +4,7 @@
 
 ### ECSS-E-ST-10C Rev.1
 System engineering general requirements, 2017-02-15, European Cooperation for Space Standardization  
-See http://ecss.nl/standard/ecss-e-st-10c-rev-1-system-engineering-general-requirements-15-february-2017/  
-Note: Simple registration is necessary.
+See http://ecss.nl/standard/ecss-e-st-10c-rev-1-system-engineering-general-requirements-15-february-2017/ (Note: Simple registration is necessary)
 
 ### NASA/SP-6105 Revision 2
 NASA Systems Engineering Handbook, revision 2  
@@ -33,5 +32,7 @@ See also https://polarsys.org/capella/arcadia.html for an overview of the method
 
 ### SysML Guide
 Sanford Friedenthal, Alan Moore, Rick Steiner, "A Practical Guide to SysML, The Systems Modeling Language", Third Edition, 2015, Morgan Kaufmann, ISBN 978-0-12-800202-5
+
+## Web Resources
 
 
