@@ -6,26 +6,39 @@ Illustrates how a set of Missions may be planned to achieve a set of Objectives.
 ## Mission deploys Component
 Illustrates how a Mission deploys a set of top-level Components (sometimes called _Systems_) corresponding to its top-level design and implementation choices. 
 ## Component contains Component
-# Illustrates how a Component may be composed of other components. The meaning of _contains_ is context-dependent, but it is always an inverse-functional property. Within a given context, a Component may be contained in at most one Component.
+Illustrates how a Component may be composed of other components. The meaning of _contains_ is context-dependent, but it is always an inverse-functional property. Within a given context, a Component may be contained in at most one Component.
 ## Component aggregates Component
-# Illustrates how a Component may be an aggregation of other components. The meaning of _aggregates_ is context-dependent, but it is not an inverse-functional property. Within a given context, a Component may be aggregated in more than one Component.
+Illustrates how a Component may be an aggregation of other components. The meaning of _aggregates_ is context-dependent, but it is not an inverse-functional property. Within a given context, a Component may be aggregated in more than one Component.
 ## Component presents Interface
 Illustrates how the externally-visible properties of a Component are organized and described.
 ## Junction joins Interface
+Illustrates how Interfaces may be joined to connect Components.
 ## {Component, Mission} performs Function
+Relates Components and Missions to their intended Functions.
 ## Function invokes Function
+Illustrates how Functions are decomposed.
 ## {Item, Flow} traverses Junction
+Illustrates the movement of discrete (Item) and non-discrete (Flow) matter or energy across Junctions.
 ## Interface {transfersIn, transfersOut} {Item, Flow}
+Illustrates the movement of Items and Flow across Interfaces.
 ## Requirement Specification
 ## Requirement specifies (Constraint constrains Property)
+Relates a requirement to a formal Constraint on a Property.
 ### Requirement specifies (Component contains Component)
+Syntactic form of a Requirement specifying compositional structure.
 ### Requirement specifies (Component performs Function)
+Syntactic form of a Functional Requirement.
 ### Requirement specifies (Component presents Interface)
+Syntactic form of an Interface Requirement.
 ## Requirement refines Requirement
+Illustrates relationships among Requirements at different levels of decomposition hierarchy.
 ## Environment influences Component
+Illustrates effect of Environments on Component.
 ## Component induces Environment
+Illustrates how Components may create Environments (e.g., thermal, RFI, etc.).
 # Analysis Ontology Patterns
 ## Characterization characterizes ...
+A general pattern for ascribing attributes to arbitrary model elements.
 ## Explanation analyzes ...
 ## Explanation explains ...
 # Project Ontology Patterns
