@@ -8,7 +8,7 @@ The main products of ST4SE are notions and patterns that are useful for Systems 
 * [Patterns](https://github.com/st4se/playground/wiki/Patterns)
 * [Competency questions](https://github.com/st4se/playground/wiki/Competency-Questions)
 
-In addition, we are assembling [background information](https://github.com/st4se/playground/wiki/References) that inform our work
+In addition, we are assembling [background information](https://github.com/st4se/playground/wiki/Background-Information) that inform our work
 
 ## Events
 We have Core Team meeting on a weekly basis.
