@@ -2,4 +2,5 @@
 * [[Home]]
 * [[Notions]]
 * [[Patterns]]
+* [[Background-Information]]
 * [[References]]
