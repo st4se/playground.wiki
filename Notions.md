@@ -33,7 +33,7 @@ A numerical or other measurable factor forming one of a set that defines a syste
 ### Quality		
 
 ### Measurement			
-There is ambiguity in this term. It could refer to the result of applying a process or the application of a process (that has a result). 
+There is ambiguity in this term. It could refer to the a) the description of a process, b) the act of application of a [measurement] process (that has a result), or c) the result(s) of the act of applying a [measurement] process. 
 
 ### Process
 Again there is some ambiguity in the use of this term. It could be 'a series of actions or steps taken in order to achieve a particular end' or just a series of actions where the particular end may not be known or knowable (without additional assumptions).
