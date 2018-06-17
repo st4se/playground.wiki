@@ -2,7 +2,7 @@
 
 ## Introduction
 
-One persistent but unhelpful idea, often stated as if it were beyond question, is that order to have a fruitful discussion of anything, we must first "define our terms". In fact, defining terms is a great way to get bogged down in (literally) interminable philosophical wrangling without communicating very much. Herbert Spencer said as much 150 years ago:
+One persistent but unhelpful idea, often stated as if it were beyond question, is that order to have a fruitful discussion of anything, we must first "define our terms". In fact, beginning by defining terms is a almost guaranteed to get bogged down in (literally) interminable philosophical wrangling without communicating very much. Herbert Spencer said as much 150 years ago:
 
 > A preliminary conception, indefinite but comprehensive, is needful as an introduction to a definite conception. A complex idea is not communicable directly, by giving one after another their component parts in their finished forms; since if no outline pre-exists in the mind of the recipient those component parts will not be rightly combined. Much labor has to be gone through which would have been saved had a general notion, however cloudy, been conveyed before the distinct and detailed delineation was commenced. [_First Principles_, 1867]
 
@@ -22,9 +22,13 @@ Richard Feynmann's _Lectures on Physics_ (Vol. 1, 1960) offers a useful example:
 
 When Feynmann says "we have no knowledge of what energy _is_", he is referring specifically to an essentialist definition (_esse_ is Latin for "to be"). Lacking that knowledge, however, is no obstacle for a physicist. Instead of trying to define what energy is, Feynmann turns instead to practicalities: energy is a quantity that can be calculated in various ways for various scenarios. For example, a body with mass _m_ moving at speed _v_ is said to have (kinetic) energy &frac12;_mv_<sup>2</sup>. This a nominalist definition. It simply says we are going to call the quantity &frac12;_mv_<sup>2</sup> _kinetic energy_ (without yet explaining why that quantity is interesting enough to warrant a name). Only after we have understood other things (e.g., conservation laws, relation between potential and kinetic energy) will we understand that. Such understanding do not come from definitions of terms.
 
-The practical guidance is not to worry about the "real" meaning of words (whatever that is), but instead to discover and say things that are true and introduce notation as required to make it easier to do so.
+The practical guidance is not to worry about the "real" meaning of words (whatever that is), but instead to discover and say things that are true and introduce notation as required to make it easier to do so. We elaborate this idea further below.
 
 ## The Challenge of Engineering Ontologies
+
+One fundamental difference between science and engineering is that the ultimate aim of science is to understand the world and the ultimate aim of engineering is to change the world. Of course, these notions are related: in a scientific experiment one changes the world (under controlled conditions) to know it better, and engineers use knowledge, and particularly scientific knowledge, to effect change. But the difference is important for our ontology development effort.
+
+Scientific ontologies attempt to describe the natural world as it is. If that turns out to be complex and unsystematic (as biology certainly is), the scientific ontologist’s duty is to account for that. Engineering ontologies, on the other hand, are not about the natural world, or in any case the natural world that is independent of human creation. We are not mere ethnographers attempting to catalog the artifacts of the engineering process. Our goal is more ambitious, but (ironically) easier. We are advancing the practice of systems engineering by discovering, by appeal to both theory and practice, a set of fundamental concepts and properties for expressing systems engineering knowledge concisely, unambiguously, and completely (for some definition of completeness).
 
 Karl Marx, _Theses on Feuerbach_ 1845:
 >The philosophers have only interpreted the world, in various ways; the point is to change it.
