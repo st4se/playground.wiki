@@ -30,7 +30,12 @@ One fundamental difference between science and engineering is that the ultimate 
 
 Scientific ontologies attempt to describe the natural world as it is. If that turns out to be complex and unsystematic (as biology certainly is), the scientific ontologist’s duty is to account for that. Engineering ontologies, on the other hand, are not about the natural world, or in any case the natural world that is independent of human creation. We are not mere ethnographers attempting to catalog the artifacts of the engineering process. Our goal is more ambitious, but (ironically) easier. We aim to advance the practice of systems engineering by discovering, by appeal to both theory and practice, a set of fundamental concepts and properties for expressing systems engineering knowledge concisely, unambiguously, and completely (for some definition of completeness). These ontologies will give us a language for describing systems, but perhaps more importantly, a language for describing and engineering process as sequences of operations that advance knowledge from one definite state to another.
 
-Karl Marx, _Theses on Feuerbach_ 1845:
+Karl Marx suumed it up concisely (_Theses on Feuerbach_, 1845):
 >The philosophers have only interpreted the world, in various ways; the point is to change it.
+
+We don't need to interpret the world of system engineering. We already know it is irregular, _ad hoc_, idiosyncratic, and lacking in doctrinal rigor. We're not going to fix that by finding some common core upon which there is widespread agreement; there is no existing consensus to be discovered. Instead, we must construct a rigorous and powerful practice and build consensus for that.
+
+Edsger Dijkstra, _On the role of scientific thought_, 1974:
+>The proper technique is clearly to postpone the concerns for general acceptance until you have reached a result of such a quality that it deserves acceptance. It is the significance of your message that should justify the care that you give to its presentation, it may be its "unusualness" that makes extra care necessary. And, secondly, what is "general"? Has Albert Einstein failed because the Theory of Relativity is too difficult for the average highschool student?
 
 ## An Example
