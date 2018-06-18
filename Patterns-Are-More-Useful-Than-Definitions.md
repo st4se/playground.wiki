@@ -59,6 +59,8 @@ Our statement suggests object property domains and ranges:
 ![](https://github.com/st4se/playground/blob/master/images/constrains-1.png)
 ![](https://github.com/st4se/playground/blob/master/images/specifies-1.png)
 
+Obviously, we will need to create a set of data properties that serve as identifiers for requirements, constraints, properties, and components. We will need to create properties to store, for example, the natural-language text of a requirement. And so on.
+
 I claim that any experienced systems engineer would understand the gist of what we're getting at here. The words we chose (e.g., Requirement, Constraint, etc.) obviously convey general some general notions, but the semantic precision comes from the graph relating concepts to object properties via domains and ranges. That is, we have established that it is meaningful to say
 
 >Requirement _R<sub>1</sub>_ specifies Constraint _Cs<sub>1</sub>_.
@@ -77,3 +79,10 @@ Having formalized one simple statement about requirements into a graph of relati
 
 We might also observe that parts of our pattern may serve as patterns in their own right. For example, the relationship between a constraint and the property it constrains is more general than its use in the context of a requirement. That same construct chould be used to describe a design-phase allocation of mass to sub-assemblies, for example.
 
+The constraint pattern such it is now is clearly not complete, but we can elaborate it by the same technique used for requirements: say something that seems to be true and and useful, then try to formalize it. For example (taking a simple case for illustrative purposes)
+
+>A constraint expresses an order relation between a quantity and a value.
+
+This suggests we need to define concepts _OrderRelation_, _Quantity_, and _QuantityValue_ and object properties _hasOrderRelation_ and _hasQuantityValue_ with domain _Constraint_ and ranges _OrderRelation_ and _QuantityValue_, respectively. (Because we are literate engineers, we recognize that the concepts we're discussing here are well-established in mathematics and metrology. Consequently, we use their well-established names.)
+
+Because we want to use our constraint pattern in the requirement pattern, we need to further specify that every Property is an Quantity (and is therefore expressible as a number and a reference).
