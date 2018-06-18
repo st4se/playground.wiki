@@ -69,4 +69,11 @@ I claim that any experienced systems engineer would understand the gist of what 
 
 >Requirement _R<sub>2</sub>_ constrains Component _Co<sub>2</sub>_.
 
-doing so requires some additional ontological housekeeping, namely, declaraing Requirement, Constraint, Property, and Component to be mutually disjoint. We do not address such issues here.)
+doing so requires some additional ontological housekeeping, namely, declaraing Requirement, Constraint, Property, and Component to be mutually disjoint. We do not address this issue further here.)
+
+Having formalized one simple statement about requirements into a graph of relationships, we can immediately observe that we have identified a modeling _pattern_ that conveys notions of completeness and well-formedness in an ontological description. Given any requirement, we should be able to find the component upon which it is binding by following the chain (_specifies_, _constrains_, _characterizes_). We have just identified a useful bit of reasoning, and in some sense the pattern is the necessary model content for the reasoning to be sound and complete. We can even formalize the defintion of _binds_ in our ontology using a SWRL rule:
+
+>specifies(?r, ?co) ^ constrains(?co, ?p) ^ characterizes(?p, ?co) -> binds(?r, ?co)
+
+We might also observe that parts of our pattern may serve as patterns in their own right. For example, the relationship between a constraint and the property it constrains is more general than its use in the context of a requirement. That same construct chould be used to describe a design-phase allocation of mass to sub-assemblies, for example.
+
