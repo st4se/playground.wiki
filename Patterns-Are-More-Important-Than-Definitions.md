@@ -40,4 +40,9 @@ Edsger Dijkstra, _On the role of scientific thought_, 1974:
 
 ## An Example
 
-Let us consider the notion of _requirement_, which is traditionally of central importance in systems engineering.
+Let us consider the notion of _requirement_, which is traditionally of central importance in systems engineering. There are various definitions of _requirement_ that we might consult, but rather than attempt to demark its essence, let's instead state some facts that we believe are (or ought to be) true about requirements in general. (Recall that we are first trying to develop a useful _concept_ of _requirement_; if, after analysis, our concept appears to be useful, then we will work to build consensus for it.)
+
+Consider this initial characterization:
+>A requirement specifies a constraint on a property that characterizes some component of an engineered system.
+
+Immediately we see some candidate classes: Requirement, Constraint, Property, Component. Without attempting to define them yet, let's add them to an ontology:
