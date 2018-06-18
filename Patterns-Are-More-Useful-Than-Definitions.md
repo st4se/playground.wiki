@@ -77,6 +77,8 @@ Having formalized one simple statement about requirements into a graph of relati
 
 >specifies(?r, ?co) ^ constrains(?co, ?p) ^ characterizes(?p, ?co) -> binds(?r, ?co)
 
+We can now formalize one aspect of the systems engineering process: a requirements specification for Component _c_, whether in the form of a document or not, contains those requirements and only those requirements _R<sub>i</sub>_ such that _R<sub>i</sub>_ binds _c_.
+
 We might also observe that parts of our pattern may serve as patterns in their own right. For example, the relationship between a constraint and the property it constrains is more general than its use in the context of a requirement. That same construct chould be used to describe a design-phase allocation of mass to sub-assemblies, for example.
 
 The constraint pattern such it is now is clearly not complete, but we can elaborate it by the same technique used for requirements: say something that seems to be true and and useful, then try to formalize it. For example (taking a simple case for illustrative purposes)
@@ -86,3 +88,7 @@ The constraint pattern such it is now is clearly not complete, but we can elabor
 This suggests we need to define concepts _OrderRelation_, _Quantity_, and _QuantityValue_ and object properties _hasOrderRelation_ and _hasQuantityValue_ with domain _Constraint_ and ranges _OrderRelation_ and _QuantityValue_, respectively. (Because we are literate engineers, we recognize that the concepts we're discussing here are well-established in mathematics and metrology. Consequently, we use their well-established names.)
 
 Because we want to use our constraint pattern in the requirement pattern, we need to further specify that every Property is an Quantity (and is therefore expressible as a number and a reference).
+
+Of course, nothing prevents us for attempting to summarize the formal meaning of any ontological concept or property in a short natural langauge précis. But this précis is not _the_ definition of the concept or property. It is at best a somewhat less precise statement of the formal semantics in the ontology.
+
+We do not need to belabor the point. Simply stating and formalizing two sentences, one about requirements, the other about constraints, was enough to initiate direct, practical ontology-building in a way that can support  reasoning and yield real-world value. We did not need to ponder, much less answer, essentialist questions like "What exactly is a requirement?" This is the way forward.
