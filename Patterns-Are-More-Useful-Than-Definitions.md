@@ -1,4 +1,4 @@
-# Patterns Are More Important Than Definitions
+# Patterns Are More Useful Than Definitions
 
 ## Introduction
 
@@ -45,4 +45,10 @@ Let us consider the notion of _requirement_, which is traditionally of central i
 Consider this initial characterization:
 >A requirement specifies a constraint on a property that characterizes some component of an engineered system.
 
-Immediately we see some candidate classes: Requirement, Constraint, Property, Component. Without attempting to define them yet, let's add them to an ontology:
+Immediately we see some candidate classes: _Requirement_, _Constraint_, _Property_, _Component_. (We defer System for the time being.) Without attempting to define them yet, let's add them to an ontology:
+
+![](https://github.com/st4se/playground/blob/master/images/classes-1.png)
+
+There are also some obvious candidate object properties: _specifies_, _constrains_, _characterizes_.
+
+![](https://github.com/st4se/playground/blob/master/images/properties-1.png)
