@@ -42,7 +42,7 @@ Edsger Dijkstra, _On the role of scientific thought_, 1974:
 
 Let us consider the notion of _requirement_, which is traditionally of central importance in systems engineering. There are various definitions of _requirement_ that we might consult, but rather than attempt to demark its essence, let's instead state some facts that we believe are (or ought to be) true about requirements in general. (Recall that we are first trying to develop a useful _concept_ of _requirement_; if, after analysis, our concept appears to be useful, then we will work to build consensus for it.)
 
-Consider this initial characterization:
+Consider this initial statement:
 >A requirement specifies a constraint on a property that characterizes some component of an engineered system.
 
 Immediately we see some candidate classes: _Requirement_, _Constraint_, _Property_, _Component_. (We defer System for the time being.) Without attempting to define them yet, let's add them to an ontology:
@@ -52,3 +52,21 @@ Immediately we see some candidate classes: _Requirement_, _Constraint_, _Propert
 There are also some obvious candidate object properties: _specifies_, _constrains_, _characterizes_.
 
 ![](https://github.com/st4se/playground/blob/master/images/properties-1.png)
+
+Our statement suggests object property domains and ranges:
+
+![](https://github.com/st4se/playground/blob/master/images/characterizes-1.png)
+![](https://github.com/st4se/playground/blob/master/images/constrains-1.png)
+![](https://github.com/st4se/playground/blob/master/images/specifies-1.png)
+
+I claim that any experienced systems engineer would understand the gist of what we're getting at here. The words we chose (e.g., Requirement, Constraint, etc.) obviously convey general some general notions, but the semantic precision comes from the graph relating concepts to object properties via domains and ranges. That is, we have established that it is meaningful to say
+
+>Requirement _R<sub>1</sub>_ specifies Constraint _Cs<sub>1</sub>_.
+<br>Constraint _Cs<sub>1</sub>_ constrains Property _P<sub>1</sub>_.
+<br>Property _P<sub>1</sub>_ characterizes Component _Co<sub>1</sub>_.
+
+(Although it may seem that we have also established that it is _not_ meaningful to so, for example:
+
+>Requirement _R<sub>2</sub>_ constrains Component _Co<sub>2</sub>_.
+
+doing so requires some additional ontological housekeeping, namely, declaraing Requirement, Constraint, Property, and Component to be mutually disjoint. We do not address such issues here.)
