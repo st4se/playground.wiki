@@ -61,7 +61,7 @@ Our statement suggests object property domains and ranges:
 
 Obviously, we will need to create a set of data properties that serve as identifiers for requirements, constraints, properties, and components. We will need to create properties to store, for example, the natural-language text of a requirement. And so on.
 
-I claim that any experienced systems engineer would understand the gist of what we're getting at here. The words we chose (e.g., Requirement, Constraint, etc.) obviously convey general some general notions, but the semantic precision comes from the graph relating concepts to object properties via domains and ranges. That is, we have established that it is meaningful to say
+I claim that any experienced systems engineer would understand the gist of what we're getting at here. The words we chose (e.g., Requirement, Constraint, etc.) obviously convey some general notions, but the semantic precision comes from the graph relating concepts to object properties via domains and ranges. That is, we have established that it is meaningful to say
 
 >Requirement _R<sub>1</sub>_ specifies Constraint _Cs<sub>1</sub>_.
 <br>Constraint _Cs<sub>1</sub>_ constrains Property _P<sub>1</sub>_.
