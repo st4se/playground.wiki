@@ -43,6 +43,15 @@ A general pattern for ascribing attributes to arbitrary model elements.
 A general pattern for explanatory bridges. An Explanation analyzes some model elements and explains others. The interpretation is that the analyzed elements, in the context of the Explanation itself, provide some justification or rationale for the explained elements. The canonical example of Explanation is allocation; a constraint on spacecraft mass can be allocated to a set of constraints on the masses of spacecraft subsystems. The Explanation would provide a rationale for the specific allocations.
 # Project Ontology Patterns
 ## Stakeholder represents Concern
+Illustrates the relation between Stakeholders and their Concerns. (A mission:Objective is a specialization of project:Concern.)
+## Authority authorizes Authority
+Illustrates how design and engineering authority is delegated, i.e., the Work Breakdown Structure.
+## Authority produces Product
+Illustrates the relation between Authorities (e.g., Work Packages) and the Products (e.g., specifications, analyses) they produce.
+## Authority supplies SuppliedElement
+Illustrates the relation between Authorities (e.g., Work Packages) and the SuppliedElements (e.g., Components) they supply.
+## RealizedElement realizes RealizedElement
+Illustrates a general relation between entities as specified by one Authority (e.g., a customer) and as realized by another (e.g., a supplier).
 # General Patterns
 ## Context
 ## Attribution and Authorization
