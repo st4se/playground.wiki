@@ -1,18 +1,18 @@
 An alphabetical list of notions that have come up in our discussions so far.  They are divided into two categories: those that appear in documented patterns and those that do not (but are included for future consideration).
 
 ## Notions Appearing in [[Patterns]] as Classes
-* [Component]	
-* [InputOutput]
-* [Interface]
-* [Interaction]
-* [Junction]
+* [[Component]	
+* [[InputOutput]
+* [[Interface]
+* [[Interaction]
+* [[Junction]
 
-## Notions Appearing in [Patterns] as Properties
-* [contains]
-* [joins]
-* [presents]
-* [transfers]
-* [traverses]
+## Notions Appearing in [[Patterns]] as Properties
+* [[contains]]
+* [[joins]]
+* [[presents]]
+* [[transfers]]
+* [[traverses]]
 
 ## Notions for Future Consideration
 * Capability		
