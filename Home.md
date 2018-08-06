@@ -4,9 +4,9 @@ Welcome to **ST4SE**: Semantic Technologies for Systems Engineering.
 
 ## Products
 The main products of ST4SE are notions and patterns that are useful for Systems Engineering
-* [Notions](https://github.com/st4se/playground/wiki/Notions)
-* [Patterns](https://github.com/st4se/playground/wiki/Patterns)
-* [Competency questions](https://github.com/st4se/playground/wiki/Competency-Questions)
+* [[Notions]]
+* [[Patterns]]
+* [[Competency questions]]
 
 In addition, we are assembling [background information](https://github.com/st4se/playground/wiki/Background-Information) that inform our work
 
