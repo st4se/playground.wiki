@@ -5,6 +5,7 @@ Welcome to **ST4SE**: Semantic Technologies for Systems Engineering.
 ## Getting Started --- How to Contribute?
 * To help streamline the contributions, and the corresponding review and curation process, it is strongly suggested that you follow  this [[Contribution Process]].
 * Before proposing additions and modifications, please, read over the paper by Steve Jenkins on [[Patterns are more Useful than Definitions]]
+* To maintain consistency in the documentation of patterns and notions, please, follow the following template: [[Template for Pattern Documentation]] and [[Template for Notion Documentation]]
 
 ## Products
 The main products of ST4SE are notions and patterns that are useful for Systems Engineering
