@@ -10,5 +10,5 @@ From the INCOSE MBSE Patterns Working Group
 
 [System of Innovation / INCOSE ASELCM S-Pattern](https://github.com/st4se/playground/wiki/_new)
 
-Domain Specific S-Patterns:
+[Domain Specific S-Patterns](https://github.com/st4se/playground/wiki/Domain-Specific-S*Patterns)
 
