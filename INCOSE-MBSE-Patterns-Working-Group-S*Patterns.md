@@ -8,7 +8,7 @@ From the INCOSE MBSE Patterns Working Group
 
 [Incremental Pedagogical S-Patterns](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-S-Patterns)
 
-
+System of Innovation / INCOSE ASELCM S*Pattern
   
 [Domain Specific S-Patterns](https://github.com/st4se/playground/wiki/Domain-Specific-S*Patterns)
 
