@@ -5,4 +5,4 @@
 * [Example Patterns from JPL IMCE](https://github.com/st4se/playground/wiki/Example-Patterns-from-JPL-IMCE)
 * [[ISO Guidelines on Definition of Terms]]
 * [Ontology Examples](https://github.com/st4se/playground/wiki/Ontology-Examples)
-* [INCOSE Patterns Working Group S*Patterns] 
+* [INCOSE Patterns Working Group S*Patterns] (https://github.com/st4se/playground/wiki/INCOSE-MBSE-Patterns-Working-Group-S*Patterns)
