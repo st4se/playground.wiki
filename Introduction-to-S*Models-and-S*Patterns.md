@@ -1,1 +1,1 @@
-Introduction to S*Models and S*Patterns
+Introduction to S-Models and S-Patterns
