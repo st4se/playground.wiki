@@ -4,7 +4,7 @@ From the INCOSE MBSE Patterns Working Group
 
 [Introduction to S-Models and S-Patterns](https://github.com/st4se/playground/wiki/_new)
  
-Introductory S-Metamodel Pattern:
+[Introductory S-Metamodel Pattern](https://github.com/st4se/playground/wiki/Introductory-S*Metamodel-Pattern)
 
 Incremental Pedagogical S-Patterns:
 
