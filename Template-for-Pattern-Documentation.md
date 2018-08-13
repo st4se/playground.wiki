@@ -32,7 +32,7 @@
 
 # Implementation
 
-[A description of TBox and ABox implementations of the pattern in OWL 2 DL.]
+[A description of TBox and ABox implementations of the pattern in [OWL 2 DL Functional Syntax](https://www.w3.org/TR/owl2-syntax/).]
 
 # Known Uses
 
