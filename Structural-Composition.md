@@ -34,6 +34,8 @@ A further benefit is that any property that can be defined recursively can be co
 
 # Implementation
 
+The following examples illustrate implmenentation of the Pattern in [OWL 2 Functional Syntax](https://www.w3.org/TR/owl2-syntax/).
+
 ## TBox Interpretation
 
 ```
