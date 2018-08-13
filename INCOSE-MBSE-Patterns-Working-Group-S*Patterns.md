@@ -2,14 +2,13 @@ From the INCOSE MBSE Patterns Working Group
 
 [INCOSE-OMG MBSE Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
 
-[Introduction to S*Models and S*Patterns](https://github.com/st4se/playground/wiki/_new)
-Introduction to S*Models and S*Patterns:
-Introductory S*Metamodel Pattern:
-Introductory S*Metamodel Pattern:
+[Introduction to S-Models and S-Patterns](https://github.com/st4se/playground/wiki/_new)
+ 
+Introductory S-Metamodel Pattern:
 
-Incremental Pedagogical S*Patterns:
+Incremental Pedagogical S-Patterns:
 
-System of Innovation / INCOSE ASELCM S*Pattern: 
+System of Innovation / INCOSE ASELCM S-Pattern: 
 
-Domain Specific S*Patterns:
+Domain Specific S-Patterns:
 
