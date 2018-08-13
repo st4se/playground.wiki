@@ -1,0 +1,1 @@
+Introductory S*Metamodel Pattern
