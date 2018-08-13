@@ -7,7 +7,8 @@ From the INCOSE MBSE Patterns Working Group
 [Base S-Metamodel Pattern](https://github.com/st4se/playground/wiki/Introductory-S*Metamodel-Pattern)
 
 [Incremental Pedagogical S-Patterns](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-S-Patterns)
-  
 
+
+  
 [Domain Specific S-Patterns](https://github.com/st4se/playground/wiki/Domain-Specific-S*Patterns)
 
