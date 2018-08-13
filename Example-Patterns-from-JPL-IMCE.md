@@ -52,6 +52,14 @@ Illustrates the relation between Authorities (e.g., Work Packages) and the Produ
 Illustrates the relation between Authorities (e.g., Work Packages) and the SuppliedElements (e.g., Components) they supply.
 ## RealizedElement realizes RealizedElement
 Illustrates a general relation between entities as specified by one Authority (e.g., a customer) and as realized by another (e.g., a supplier).
+## DevelopedElement manifests DevelopmentState
+Illustrates the stages of development (e.g., draft, preliminary, final) for an engineered article (e.g., Component, Product, Facility).
+## Authority executes Process
+## Process invokes Process
+## Process interchangesThrough InterchangePoint
+## Interchange involves InterchangePoint
+## Deliverable participatesIn Interchange
+## InterchangePoint receives/delivers Deliverable
 # General Patterns
 ## Context
 ## Attribution and Authorization
