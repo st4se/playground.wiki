@@ -1,0 +1,1 @@
+The base introductory subset of the S*Metamodel
