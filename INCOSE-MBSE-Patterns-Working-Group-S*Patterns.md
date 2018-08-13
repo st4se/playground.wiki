@@ -1,0 +1,1 @@
+From the INCOSE MBSE Patterns Working Group
