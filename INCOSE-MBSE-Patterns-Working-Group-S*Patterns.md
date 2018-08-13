@@ -8,5 +8,5 @@ Incremental Pedagogical S*Patterns:
 
 System of Innovation / INCOSE ASELCM S*Pattern: 
 
-Domain Specific S*Patterns
+Domain Specific S*Patterns:
 
