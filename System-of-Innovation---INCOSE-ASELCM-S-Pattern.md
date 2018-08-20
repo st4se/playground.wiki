@@ -1,1 +1,0 @@
-System of Innovation / INCOSE ASELCM S-Pattern
