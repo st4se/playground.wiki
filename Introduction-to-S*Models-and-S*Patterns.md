@@ -10,4 +10,8 @@ Like all models, S&ast;Models need only be as big in scope as necessary for thei
 
 An __S&ast;Pattern__ is an S&ast;Model that represents a family (collection, product line, archetype, class, species) of similar systems. An S&ast;Pattern is made up of the very same S&ast;Metamodel elements as any other S&ast;Model. For example, a model of an Automobile can be made general enough to represent more than one specific type of car; a model of an Aircraft can be made general enough to represent more than one specific type of plane. 
 
+S&ast;Patterns describe recurrences that appear across S&ast;Models. This can occur in different ways:
 
+1. Multiple appearances of a single, smaller S&ast;Pattern may appear repeatedly within a single S&ast;Model. An example would be Networked Electronic Control Modules (ECMs) appearing multiple times in single Vehicle.
+
+2. A larger S&ast;Pattern may appear as different configurations of a single system, such as a Vehicle S7ast;Pattern, configured as an Ambulance, Delivery Truck, Passenger Vehicle, or Armored Car. 
