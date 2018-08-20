@@ -22,6 +22,6 @@ If an S&ast;Pattern has been sufficiently built out as a complete enough model (
 
 1. The population/depopulation of one or multiple instances of classes and relationships in the parent S&ast;Pattern, into the configured S&ast;Model. (These may be subject to configuration rules.)
 
-2. The setting of values on attributes (parameters, variables) in the model. These may be numerical, enumerated lists, or other types of variable value sets. 
+2. The setting of values on attributes (parameters, variables) in the model. These may be numerical, enumerated lists, or other types of variable value sets. (These may be subject to configuration rules.)
 
  
