@@ -1,4 +1,4 @@
-Introduction to S-Models and S-Patterns
+Introduction to S&ast;Models and S&ast;Patterns
 
 What is the smallest model of a system, for purposes of engineering and science? 
 
