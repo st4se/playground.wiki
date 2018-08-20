@@ -14,4 +14,4 @@ S&ast;Patterns describe recurrences that appear across S&ast;Models. This can oc
 
 1. Multiple appearances of a single, smaller S&ast;Pattern may appear repeatedly within a single S&ast;Model. An example would be Networked Electronic Control Modules (ECMs) appearing multiple times in single Vehicle.
 
-2. A larger S&ast;Pattern may appear as different configurations of a single system, such as a Vehicle S7ast;Pattern, configured as an Ambulance, Delivery Truck, Passenger Vehicle, or Armored Car. 
+2. A larger S&ast;Pattern may appear as different configurations of a single system, such as a Vehicle S&ast;Pattern, configured as an Ambulance, Delivery Truck, Passenger Vehicle, or Armored Car. 
