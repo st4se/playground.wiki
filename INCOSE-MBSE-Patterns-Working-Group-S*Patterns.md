@@ -12,3 +12,4 @@ From the INCOSE MBSE Patterns Working Group
   
 [Domain Specific S-Patterns](https://github.com/st4se/playground/wiki/Domain-Specific-S*Patterns)
 
+[S*Mappings]
