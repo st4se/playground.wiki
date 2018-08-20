@@ -1,6 +1,6 @@
 From the INCOSE MBSE Patterns Working Group
 
-[INCOSE-OMG MBSE Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
+[INCOSE-OMG MBSE Patterns WG Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
 
 [Introduction to S-Models and S-Patterns](https://github.com/st4se/playground/wiki/Introduction-to-S-Models-and-S-Patterns)
  
