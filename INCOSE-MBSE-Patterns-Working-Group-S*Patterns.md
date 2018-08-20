@@ -2,7 +2,7 @@ From the INCOSE MBSE Patterns Working Group
 
 [INCOSE-OMG MBSE Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
 
-[Introduction to S-Models and S-Patterns](https://github.com/st4se/playground/wiki/_new)
+[Introduction to S-Models and S-Patterns](https://github.com/st4se/playground/wiki/Introduction-to-S-Models-and-S-Patterns)
  
 [Base S-Metamodel Pattern](https://github.com/st4se/playground/wiki/Introductory-S*Metamodel-Pattern)
 
