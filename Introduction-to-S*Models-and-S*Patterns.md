@@ -4,7 +4,7 @@ The __S&ast;Metamodel__ is a metamodel (that is, a model of other models) chosen
 
 Any model that conforms to the S&ast;Metamodel is called an __S&ast;Model__. 
 
-Note that the above is independent of the use of any specific modeling language, and intended to be compatible with the use of substantially all contemporary modeling languages. That is, S&ast;Models can be represented in OMG SysML, IDEF, OPM, or other specific modeling languages. The S&ast;Metamodel is intended to be the smallest framework of ideas (including their relationships and properties) required for purposes of engineering or science. (For more on connection to specific languages, refer to S&ast;Mappings in later section.) 
+Note that the above is independent of the use of any specific modeling language, and intended to be compatible with the use of substantially all contemporary modeling languages and related toolsets. That is, S&ast;Models can be represented in OMG SysML, IDEF, OPM, or other specific modeling languages. The S&ast;Metamodel is intended to be the smallest framework of ideas (including their relationships and properties) required for purposes of engineering or science. (For more on connection to specific languages, refer to S&ast;Mappings in later section.) 
 
 Like all models, S&ast;Models need only be as big in scope as necessary for their intended purpose. So, an S&ast;Model could represent nothing more than the information describing removal of an automobile tire, saying nothing about the rest of a car or its life cycle. But, an S&ast;Model could also represent the entire vehicle, for purposes of, say, specifying requirements, high level design, tracing of design to requirements, analysis of failure modes and effects, etc.  
 
