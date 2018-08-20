@@ -1,1 +1,0 @@
-Base S-Metamodel Pattern
