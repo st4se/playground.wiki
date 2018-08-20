@@ -2,7 +2,7 @@ __S&ast;Metamodel:__
 
 What is the smallest model of a system, for purposes of engineering and science? 
 
-The __S&ast;Metamodel__ is a metamodel (that is, a model of other models) chosen to contain the smallest set of ideas that have been found necessary for the historical purposes of engineering and science, to represent systems over their life cycles. The content of the S&ast;Metamodel is introduced in [Base S&ast;Metamodel Pattern](https://github.com/st4se/playground/wiki/Base-S*Metamodel-Pattern)
+The __S&ast;Metamodel__ is a metamodel (that is, a model of other models) chosen to contain the smallest set of ideas that have been found necessary for the historical purposes of engineering and science, to represent systems over their life cycles. The content of the S&ast;Metamodel is introduced in [Base S&ast;Metamodel Pattern](https://github.com/st4se/playground/wiki/Base-S*Metamodel-Pattern).
 
 __S&ast;Models:__
 
