@@ -6,4 +6,4 @@ Any model that conforms to the S&ast;Metamodel is called an __S&ast;Model__.
 
 Note that the above is independent of the use of any specific modeling language, and intended to be compatible with the use of substantially all contemporary modeling languages. That is, S&ast;Models can be represented in OMG SysML, IDEF, OPM, or other specific modeling languages. The S&ast;Metamodel is intended to be the smallest framework of ideas (including their relationships and properties) required for purposes of engineering or science. (For more on connection to specific languages, refer to S&ast;Mappings in later section.) 
 
-
+An __S&ast;Pattern__ is an S&ast;Model that represents a family (collection, product line, archetype, class, species) of similar systems. An S&ast;Pattern is made up of the very same S&ast;Metamodel elements as any other S&ast;Model. For example, a model of an Automobile can be made general enough to represent more than one specific type of car; a model of an Aircraft can be made general enough to represent more than one specific type of plane. 
