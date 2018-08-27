@@ -1,6 +1,6 @@
 A "System" is a set of interacting System Components:
 
-![](https://github.com/st4se/playground/blob/master/images/System2.jpg)
+![](https://github.com/st4se/playground/blob/master/images/System2.jpg=250x)
 
  (insert system diagram image)
 
