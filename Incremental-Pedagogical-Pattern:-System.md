@@ -1,7 +1,9 @@
 A "System" is a set of interacting System Components:
 
 
-     (insert system diagram image)
+    ![](https://github.com/st4se/playground/blob/master/images/System2.jpg)
+
+ (insert system diagram image)
 
 
 By "Interaction" we mean that the System Components are exchanging "Input-Outputs", which are Energy, Force, Material, or Information, resulting in change of "State" of the System Components.
