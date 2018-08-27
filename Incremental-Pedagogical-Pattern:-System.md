@@ -1,4 +1,4 @@
-A _System_ is a set of interacting System Components:
+A <System> is a set of interacting System Components:
 
 
 
