@@ -1,4 +1,4 @@
-A <System> is a set of interacting System Components:
+A <u>System<u> is a set of interacting System Components:
 
 
 
