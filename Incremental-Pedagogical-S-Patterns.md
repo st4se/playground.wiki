@@ -1,6 +1,6 @@
 For learning the S*Metamodel Incrementally: 
 
-Systems
+[Systems](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-Pattern:-System)
 
 Interactions and States
 
