@@ -22,7 +22,7 @@ I think the way we have formalized the Surrogate Pilot Project makes this applic
 
 # Structure
 
-![Example](https://github.com/st4se/playground/wiki/Mission_pursues_Objective.jpg)
+![Example](https://github.com/st4se/playground/blob/master/Mission_pursues_Objective.jpg)
 
 # Participants
 
