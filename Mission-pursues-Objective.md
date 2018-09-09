@@ -22,8 +22,8 @@ I think the way we have formalized the Surrogate Pilot Project makes this applic
 
 # Structure
 
-[A graphical representation of the pattern.]
- 
+[[https://github.com/st4se/playground/wiki/Mission_pursues_Objective.jpg]]
+
 # Participants
 
 [A listing of the classes and data properties used in the pattern and their roles in it.]
