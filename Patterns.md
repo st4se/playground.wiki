@@ -9,7 +9,9 @@ A topical list of patterns for Systems Engineering.  Pattern names displayed in 
 
 * Constraints
 * Objectives
-** [Mission pursues Objective](https://github.com/st4se/playground/wiki/Mission-pursues-Objective)
+
+    * [Mission pursues Objective](https://github.com/st4se/playground/wiki/Mission-pursues-Objective)
+
 * Refinement
 * Derivation
 
