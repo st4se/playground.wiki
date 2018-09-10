@@ -8,6 +8,6 @@ Whereas the formal S-Metamodel is represented in a UML derivative, the conceptua
 
 
 
-![](https://github.com/st4se/playground/blob/master/images/Circular%20Causality%20Loop.png) 
+![](https://github.com/st4se/playground/blob/master/images/S-Metamodel%20Subset.png) 
 
 
