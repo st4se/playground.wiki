@@ -1,6 +1,6 @@
 Interactions (Functional Interactions) and Functional Roles
 
-As discussed in [Systems](https://github.com/st4se/playground/wiki/Base-S*Metamodel-Pattern)
+As discussed in [System](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-Pattern:-System)
 
 
 
