@@ -6,7 +6,7 @@ A multi-year history of the Patterns Working Group and its publications may be f
 
 [INCOSE-OMG MBSE Patterns WG Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
 
-An incremental walk-through of the S*Metamodel base pattern and discussion of the S*Patterns that emerge from it is provided by these wiki links: 
+An incremental walk-through of the S&ast;Metamodel base pattern and discussion of the S&ast;Patterns that emerge from it is provided by these wiki links: 
 
 [Introduction to S&ast;Models and S&ast;Patterns](https://github.com/st4se/playground/wiki/Introduction-to-S*Models-and-S*Patterns)
  
