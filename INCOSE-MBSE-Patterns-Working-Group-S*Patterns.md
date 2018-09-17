@@ -1,4 +1,4 @@
-From the INCOSE MBSE Patterns Working Group
+__From the INCOSE MBSE Patterns Working Group__
 
 The INCOSE MBSE Patterns Working Group is a technical working group of the International Council on Systems Engineering (INCOSE), and a part of the INCOSE - OMG MBSE Initiative. This working group is concerned with model-based representation of recurring patterns, their use, related methodology, tooling, and connections to the math-science foundations of systems engineering as a discipline. 
 
