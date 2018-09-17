@@ -4,7 +4,7 @@ The rise of a number of MBSE methodologies and system representation standards h
 
 The diagram below is a simplified summary of some of the key portions of the S*Metamodel. This diagram is not the sort that is produced in a related engineering project, but instead is a representation of the underlying classes and relationships upon which those project-specific models are based.  Those project-specific models may be in any modeling language (including but not limited to SysML, IDEF, or otherwise) and supported by any engineering tool or information system. 
   
-Whereas the formal S-Metamodel is represented in a UML derivative, the conceptual awareness extract of the diagram below is a simplified representation of selected S-Metaclasses and key relationships that connect them.  It summarizes some of the most important S-Metamodel concepts (discussed in the sections below) leading to some of the above benefits.  These are incrementally discussed in the subsequent "pedagogical increments" later below.
+Whereas the formal S-Metamodel is represented in a UML derivative, the conceptual awareness extract of the diagram below is a simplified representation of selected S-Metaclasses and key relationships that connect them.  It summarizes some of the most important S-Metamodel concepts (discussed in the sections below) leading to some of the above benefits.  These are incrementally discussed in the subsequent "pedagogical increments"  [Incremental Pedagogical Introductions ](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-S-Patterns)   later below.
 
 
 
