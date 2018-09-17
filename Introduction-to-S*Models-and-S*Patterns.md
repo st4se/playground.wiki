@@ -46,8 +46,7 @@ __S&ast;Pattern Hierarchy__
 
 By progressive specialization, a class hierarchy of S&ast;Patterns results, as illustrated by the diagram below:
 
-
-https://github.com/st4se/playground/blob/master/images/S-Pattern%20Hierarchy.png
+![](https://github.com/st4se/playground/blob/master/images/S-Pattern%20Hierarchy.png) 
 
 
 
