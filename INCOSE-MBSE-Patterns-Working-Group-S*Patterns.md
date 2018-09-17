@@ -11,7 +11,7 @@ A more incremental walk-through of the S&ast;Metamodel base pattern and discussi
  
 [S&ast;Metamodel Pattern](https://github.com/st4se/playground/wiki/S*Metamodel-Pattern)
 
-[Incremental Pedagogical Introduction](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-S-Patterns)
+[Incremental Pedagogical Introductions](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-Introductions)
 
 [System of Innovation / INCOSE ASELCM S*Pattern](https://github.com/st4se/playground/wiki/System-of-Innovation---INCOSE-ASELCM-S*Pattern)
   
