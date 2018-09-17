@@ -42,5 +42,20 @@ __Instances Not Required__
 
 A configured or specialized S&ast;Model may always be used as an S&ast;Pattern itself. Neither Configuration nor Specialization of an S&ast;Pattern requires use of an "instance" in the sense that classes refer to sets and instances refer to members of those sets. Both S&ast;Models and S&ast;Patterns, no matter how many times specialized or configured, needs to be understood as a single instance in the sense of members of sets or subsets that the S&ast;Models and S&ast;Patterns represent. 
 
+__S&ast;Pattern Hierarchy__
+
+By progressive specialization, a class hierarchy of S&ast;Patterns results, as illustrated by the diagram below:
+
+
+
+
+
+
+
+
+
+
+
+
 __Gestalt Rules:__
  
