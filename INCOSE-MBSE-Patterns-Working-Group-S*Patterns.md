@@ -4,7 +4,7 @@ The INCOSE MBSE Patterns Working Group is a technical working group of the Inter
 
 A condensed overview of this model-based pattern approach, including its connections to other approaches, nomenclatures, and longer term history may be found in:
 
-(https://github.com/st4se/playground/blob/master/PBSE%20Extension%20of%20MBSE--Methodology%20Summary%20%20%20%20%20V1.5.5A.pdf)
+[](https://github.com/st4se/playground/blob/master/PBSE%20Extension%20of%20MBSE--Methodology%20Summary%20%20%20%20%20V1.5.5A.pdf)
 
 A multi-year history of the Patterns Working Group and its publications may be found at:
 [INCOSE-OMG MBSE Patterns WG Wiki](http://www.omgwiki.org/MBSE/doku.php?id=mbse:patterns:patterns)
