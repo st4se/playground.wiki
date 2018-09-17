@@ -9,7 +9,7 @@ A more incremental walk-through of the S&ast;Metamodel base pattern and discussi
 
 [Introduction to S&ast;Models and S&ast;Patterns](https://github.com/st4se/playground/wiki/Introduction-to-S*Models-and-S*Patterns)
  
-[S&ast;Metamodel Pattern](https://github.com/st4se/playground/wiki/Base-S*Metamodel-Pattern)
+[S&ast;Metamodel Pattern](https://github.com/st4se/playground/wiki/S*Metamodel-Pattern)
 
 [Incremental Pedagogical Introduction](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-S-Patterns)
 
