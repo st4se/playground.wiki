@@ -6,8 +6,6 @@ Interactions (Functional Interactions) and Functional Roles
 
 [Interactions (Functional Interactions) and Roles (Functional Roles)](https://github.com/st4se/playground/wiki/Interactions-(Functional-Interactions)-and-Functional-Roles)
 
-https://github.com/st4se/playground/wiki/Interactions-(Functional-Interactions)-and-Functional-Roles
-
 
 Interfaces and Systems of Access
 
