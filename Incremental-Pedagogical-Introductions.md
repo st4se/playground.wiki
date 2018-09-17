@@ -1,6 +1,6 @@
 The following are listed separately solely for learning purposes, not for separate administration as independently maintained formal patterns. The are subsets of the S*Metamodel, which is a separate administrated formal pattern.  
 
-[Systems](https://github.com/st4se/playground/wiki/Incremental-Pedagogical-Pattern:-System)
+[System](https://github.com/st4se/playground/wiki/System)
 
 [Interactions and Roles](https://github.com/st4se/playground/wiki/Interactions-and-Roles)
 
