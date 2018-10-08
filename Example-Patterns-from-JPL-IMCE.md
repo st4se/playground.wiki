@@ -55,11 +55,19 @@ Illustrates a general relation between entities as specified by one Authority (e
 ## DevelopedElement manifests DevelopmentState
 Illustrates the stages of development (e.g., draft, preliminary, final) for an engineered article (e.g., Component, Product, Facility).
 ## Authority executes Process
+Illustrates how Authorities (e.g., WorkPackages) conduct activities in the service of supplying a Mission (and its Components, Products, etc.) A Process is analogous to a Task in critical-path scheduling.
 ## Process invokes Process
+Illustrates execution dependencies among Processes. Analogous to the task-subtask relationship in critical path scheduling.
 ## Process interchangesThrough InterchangePoint
+Illustrates how a Process may interchange specific types of Deliverables.
 ## Interchange involves InterchangePoint
+Illustrates how multiple Processes may cooperate to interchange Deliverables.
 ## Deliverable participatesIn Interchange
+Illustrates how Deliverables are interchanged.
 ## InterchangePoint receives/delivers Deliverable
+Illustrates a Process's directional interchanges of Deliverables.
 # General Patterns
-## Context
-## Attribution and Authorization
+## Provenance
+Systems Engineering is fundamentally a collaborative enterprise. Consequently, it is valuable if not essential to attribute knowledge in an ontological model to an author, or perhaps more precisely, an authority. Assertions do not carry their complete semantics alone; there is always some context required.
+### Context
+### Attribution and Authorization
