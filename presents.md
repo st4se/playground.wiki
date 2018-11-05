@@ -1,0 +1,1 @@
+Present - (of a thing) existing or occurring in a place or thing.
