@@ -1,0 +1,1 @@
+Though 'interaction' is a noun it's common usage may suggest its a process.
