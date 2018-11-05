@@ -1,0 +1,1 @@
+The notion of 'component' is a role an entity has or realizes in some context for some period of time.
