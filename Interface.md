@@ -1,0 +1,1 @@
+Interface - a point where two systems, subjects, organizations, etc., meet and interact
