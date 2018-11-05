@@ -1,0 +1,1 @@
+Is a 'junction' a type of interface? Or is it as defined in a definition: a point where two or more things are joined? If a 'point', is it a type of location?
