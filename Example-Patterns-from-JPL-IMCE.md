@@ -137,4 +137,37 @@ In general, the customer's position (demand) is asserted first, and the supplier
 
 #### Asserting Customer Demand
 
-The general mechanism for asserting demand is simply to assert existence of the demanded object. For example, if the Europa Clipper Project (an authority) wishes to assert a demand for a Flight System, it merely creates a stereotyped «mission:Component» in its package or any sub-package for which Flight System is the innermost containing authority. 
+The general mechanism for asserting demand is simply to assert existence of the demanded object. For example, if the Europa Clipper Project (an authority) wishes to assert a demand for a Flight System, it merely creates a stereotyped «mission:Component» in its package or any sub-package for which Flight System is the innermost containing authority.
+
+![](https://github.com/st4se/playground/blob/master/images/Project%20authorizes%20Flight%20System.png)
+
+In general, it is not sufficient for an authority merely to declare it is the customer for a demanded object; the demand itself will not cause the object to appear. The general pattern is that the customer authority further authorizes a supplying authority and explicitly relates the supplier and the thing supplied:
+
+![](https://github.com/st4se/playground/blob/master/images/Project%20authorizes%20Flight%20System%20supplier.png)
+
+Note that by the Fundamental Principles above, we can interpret this diagram as saying that the Europa Clipper Project authorizes the following declarations:
+
+1. There shall be a «mission:Component» named Flight System.
+1. There shall be a «project:WorkPackage» named Flight System.
+1. The Flight System Work Package supplies the Flight System Component.
+
+Taken together, these statements denote a delegation of authority. That is, the Europa Clipper Project delegates the authority to design and build the Flight System to the Flight System Work Package. The Project, of course, retains its authority to levy requirements and acceptance criteria on the Flight System as appropriate to its role as customer.
+
+#### Asserting Supplier Response
+
+Having been delegated the authority to supply a Flight System, the Flight System Work Package responds by producing a design specification that describes an actual Flight System that complies with the constraints embodied in the Project's specifications. The model element representing this Flight System is contained within the Flight System Work Package; all properties, characterizations, or other assertions made about the Flight System within this package represent the exercise of the Flight System Work Package's design authority.
+
+A Work Package may supply more than one component. Consequently, we use the «project:realizes» relationship to indicate that a particular component purports to be a satisfactory realization of a particular customer specification. The process of ensuring that it does is called verification, and other model elements will be necessary to convey its activities and results. Although the diagram does not convey it, the «project:realizes» relationship is asserted by the supplier (i.e., the Flight System Work Package), because the claim it conveys is made by the supplier. Claims about verification may be made by both customer and supplier.
+
+![](https://github.com/st4se/playground/blob/master/images/Flight%20System%20Realization.png)
+
+To emphasize what may not be obvious, the two «mission:Component»s in the above diagram, although they have the same name stem ("Flight System"). Their qualified names, of course, are distinct because they appear at different locations in the containment tree. While this may seem confusing, two factors mitigate against considering it a serious problem:
+
+* the name stems are not required to be identical and can be specialized as required, and
+* most of the engineering work performed by either authority is local to it and will involve only one such component.
+
+# References
+
+1. Benjamin S. Blanchard and Wolter J. Fabrycky, _Systems Engineering and Analysis_, Prentice-Hall, Inc., 1981.
+1. Jeremy J. Carroll, Christian Bizer, Pat Hayes, Patrick Stickler, _Named Graphs, Provenance, and Trust_,  Proceedings of the 14th International Conference on World Wide Web, 2005.
+1. Object Management Group, _OMG Meta Object Facility (MOF) Core Specification_, Version 2.4.2, 2014.
