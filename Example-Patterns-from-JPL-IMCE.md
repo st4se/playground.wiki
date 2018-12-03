@@ -96,6 +96,8 @@ In the field of knowledge management the association of assertions with assertin
 1. The RDF query language SPARQL permits retrieving the graph associated with each of a set of statements satisfying a query pattern.
 1. The same mechanism permits restricting a query to a specific graph or set of graphs.
 
+### Application to SysML
+
 We turn to the problem of conveying authorization (or provenance) in UML/SysML. (For the purpose of discussion we well refer to the SysML profile and its antecedents as "SysML".) SysML includes a Package construct that matches fairly closely the semantics required to maintain our authorization invariants.<sup>3</sup> In particular:
 
 1. Every model element belongs to a single package.
@@ -103,3 +105,36 @@ We turn to the problem of conveying authorization (or provenance) in UML/SysML. 
 1. For every package it is possible to determine the model elements that belong to it.
 
 Consequently, it is natural to use the packaging capability of SysML to convey authority. The following subsections elaborate on this idea to illustrate a general approach to authority-based model organization.
+
+Authority-based SysML model organization can be summarized in the form of a few principles:
+
+1. Every authority (project, program, work package) is represented in the model as a UML Package. Packages representing authorities have applied stereotypes from the IMCE Project Ontology: «project:Project», «project:Program», or «project:WorkPackage».
+1. All model assertions made by a given authority are contained in that authority's package or in a (possibly transitively-) contained non-authority package thereof. That is, every assertion is authorized by its innermost containing authority.
+1. Authorization of another authority is interpreted as delegation. (Note: There may be practical reasons for allowing some greater flexibility in conveying authorization via package containment. For such cases the «project:authorizes» relationship may use convey delegation from one authority to another. We interpret occurrences of «project:authorizes» as superseding any delegation implied by package containment.)
+
+### Example: Modeling Customer-Supplier Relationships
+
+When a large enterprise creates a Work Breakdown Structure to convey authority delegation, it is nearly always true that the authorities (work packages) in that structure have customer/supplier relationships with each other. Consider the following WBS fragment:
+
+    1 Project
+        1.1 Flight System
+            1.1.1 Propulsion Subsystem
+            1.1.2 Telecom Subsystem
+            etc.
+        1.2 Ground System
+        etc.
+
+In common usage, the numbering and indentation convey that
+
+* 1 Project is the customer for Flight System and Ground System.
+* 1.1 Flight System is the supplier of the Flight System.
+* 1.1 Flight System is the customer for Propulsion Subsystem and Telecom Subsystem
+* 1.1.1 Propulsion Subsystem is the supplier of the Propulsion Subsystem.
+* 1.1.2 Telecom Subsystem is the supplier of the Telecom Subsystem.
+* 1.2 Ground System is the supplier of the Ground System.
+
+In general, the customer's position (demand) is asserted first, and the supplier responds to that demand. We will consider each in turn. (Note that we do not assume a formal procurement at every customer/supplier interface. The principles and modeling patterns apply wherever there is delegation of authority and exchange of value.)
+
+#### Asserting Customer Demand
+
+The general mechanism for asserting demand is simply to assert existence of the demanded object. For example, if the Europa Clipper Project (an authority) wishes to assert a demand for a Flight System, it merely creates a stereotyped «mission:Component» in its package or any sub-package for which Flight System is the innermost containing authority. 
