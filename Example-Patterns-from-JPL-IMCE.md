@@ -69,5 +69,37 @@ Illustrates a Process's directional interchanges of Deliverables.
 # General Patterns
 ## Provenance
 Systems Engineering is fundamentally a collaborative enterprise. Consequently, it is valuable if not essential to attribute knowledge in an ontological model to an author, or perhaps more precisely, an authority. Assertions do not carry their complete semantics alone; there is always some context required.
-### Context
-### Attribution and Authorization
+### Authority Delegation and the Work Breakdown Structure
+Before addressing the specifics of modeling the Work Breakdown Structure, it is worthwhile to review its essential purpose and features; those elements have been somewhat subsumed by incidental considerations in contemporary usage. A well-known reference describes the WBS as follows:
+
+> The WBS is a product-oriented family tree that leads to the identification of the functions, activities, tasks, subtasks, work packages, and so on, that must be performed for the completion of a given program. It displays and defines the system (or product) to be developed, produced, operated, and supported, and portrays all of the elements of work to be accomplished. The WBS is not an organizational chart in terms of the project personnel assignments and responsibilities, but does represent and organization of work packages prepared for the purposes of program planning, budgeting, contracting, and reporting.<sup>1</sup>
+
+Note immediately that the role of the WBS in financial matters (budgeting, reporting) is secondary to its role in planning and organizing the work to be performed. (That's why it's called the Work Breakdown Structure.) In that sense it is fundamental, not incidental, to the practice of systems engineering. It does, of course, play a role in financial matters, but that is primarily because the most rational way to plan budgets and accrue costs is to align the accounting structure with the actual structural decomposition of the work to be performed. Financial structures follow work structures, not the other way around.
+
+A simple endeavor that can be successfully accomplished by one person or a small cooperating team does not necessarily require a WBS, and it almost certainly does not require a hierarchical WBS with multiple levels. More complex enterprises, however, are characterized by the need to divide the work up in ways that can be delegated to teams, each team having considerable discretion in the execution of its tasks, including the further subdivision of those tasks into subtasks and their assignment to subteams. This leads to the familiar tree-structured WBS. We say each node in this tree is an Authority, meaning that it represents the power to author (that is, to create). The edges in the tree represent delegation of authority; a higher-level Authority assigns some subset of its authoring power to a lower-level Authority.
+
+There are, of course, other powers: the power to require, to review, to ratify, to reject, to direct, etc. Each of these can be seen, however, as an exercise of authoring power: to state a requirement, to write a review, to issue a statement of ratification, to issue a policy directive, etc. While it may seem a bit artificial at first, construing authority as the power to create gives us a simple organizing principle for models that allows for a natural association between authorities (programs, projects, work packages) and the things they produce (designs, reports, hardware, software, science data, etc.).
+
+For the purposes of reflecting long-standing practices at NASA and JPL, we further refine the notion of Authority into Program, Project, and Work Package with the restriction that nothing may delegate to a Program and only a Program may delegate to a Project.
+
+Consider this notion of authority in the context of modeling: a model is a set of assertions (whether textual, graphical, or otherwise). These assertions are created (or authored) by humans or by automated agents acting as their proxies. In that sense they are the result of exercise of authority. In exactly the same way that a large engineering enterprise becomes tractable through the hierarchical delegation of authority, a large model becomes manageable through an isomorphic delegation of modeling authority. It is worth reiterating at this point that, if the WBS is the organizing principle of the work, then it must also be the organizing principle of the model, because model-building is part of the work.
+
+We can state some invariants for effecting authority delegation in large complex models:
+
+1. Every assertion in the model is asserted by a single authority.
+1. For every assertion in the model it is possible to determine explicitly and unambiguously which authority asserted it.
+1. For every authority in the model it is possible to determine explicitly and unambiguously which assertions it has made.
+
+In the field of knowledge management the association of assertions with asserting authority is sometimes called provenance. It should become clear upon reflection that provenance must be expressed by some means other than ordinary model assertions. Otherwise, the provenance assertions are themselves subject to provenance assertions, leading to paradoxical self-reference. Similar issues arise in other disciplines. For example, the Semantic Web's Resource Description Framework exploits a concept called named graphs to convey provenance.<sup>2</sup> Named graphs associate a graph identifier with an RDF statement (assertion) in such a way that the invariants above are preserved. Specifically,
+
+1. Every RDF statement belongs to a single graph.
+1. The RDF query language SPARQL permits retrieving the graph associated with each of a set of statements satisfying a query pattern.
+1. The same mechanism permits restricting a query to a specific graph or set of graphs.
+
+We turn to the problem of conveying authorization (or provenance) in UML/SysML. (For the purpose of discussion we well refer to the SysML profile and its antecedents as "SysML".) SysML includes a Package construct that matches fairly closely the semantics required to maintain our authorization invariants.<sup>3</sup> In particular:
+
+1. Every model element belongs to a single package.
+1. For every model element it is possible to determine which package it belongs to.
+1. For every package it is possible to determine the model elements that belong to it.
+
+Consequently, it is natural to use the packaging capability of SysML to convey authority. The following subsections elaborate on this idea to illustrate a general approach to authority-based model organization.
